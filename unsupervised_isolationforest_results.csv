@@ -1,0 +1,1999 @@
+tcp.srcport,tcp.dstport,http.response.code,http.content_length,http.request.method_0,http.request.method_GET,http.request.method_POST,uri_length,is_admin,is_api,anomaly,anomaly_label
+55893,8000,0.0,28.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55893,200.0,49.0,True,False,False,1,0,0,1,Normal
+55894,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,55894,200.0,29.0,True,False,False,1,0,0,1,Normal
+55895,8000,0.0,28.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55895,200.0,49.0,True,False,False,1,0,0,1,Normal
+55896,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55896,200.0,33.0,True,False,False,1,0,0,1,Normal
+55897,8000,0.0,28.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55897,200.0,49.0,True,False,False,1,0,0,1,Normal
+55898,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,55898,200.0,17.0,True,False,False,1,0,0,-1,Shadow/API Attack
+55899,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55899,200.0,52.0,True,False,False,1,0,0,1,Normal
+55900,8000,0.0,28.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55900,200.0,49.0,True,False,False,1,0,0,1,Normal
+55901,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,55901,200.0,29.0,True,False,False,1,0,0,1,Normal
+55902,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,55902,200.0,29.0,True,False,False,1,0,0,1,Normal
+55903,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55903,200.0,43.0,True,False,False,1,0,0,1,Normal
+55904,8000,0.0,28.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55904,200.0,49.0,True,False,False,1,0,0,1,Normal
+55905,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55905,200.0,52.0,True,False,False,1,0,0,1,Normal
+55906,8000,0.0,28.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55906,200.0,49.0,True,False,False,1,0,0,1,Normal
+55907,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55907,200.0,33.0,True,False,False,1,0,0,1,Normal
+55908,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55908,200.0,43.0,True,False,False,1,0,0,1,Normal
+55909,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55909,200.0,33.0,True,False,False,1,0,0,1,Normal
+55910,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55910,200.0,43.0,True,False,False,1,0,0,1,Normal
+55911,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55911,200.0,29.0,True,False,False,1,0,0,1,Normal
+55912,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55912,200.0,29.0,True,False,False,1,0,0,1,Normal
+55913,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55913,200.0,44.0,True,False,False,1,0,0,1,Normal
+55914,8000,0.0,29.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55914,200.0,50.0,True,False,False,1,0,0,1,Normal
+55915,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55915,200.0,33.0,True,False,False,1,0,0,1,Normal
+55916,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55916,200.0,43.0,True,False,False,1,0,0,1,Normal
+55917,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55917,200.0,29.0,True,False,False,1,0,0,1,Normal
+55918,8000,0.0,29.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55918,200.0,50.0,True,False,False,1,0,0,1,Normal
+55919,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55919,200.0,43.0,True,False,False,1,0,0,1,Normal
+55920,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55920,200.0,29.0,True,False,False,1,0,0,1,Normal
+55921,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55921,200.0,52.0,True,False,False,1,0,0,1,Normal
+55922,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55922,200.0,29.0,True,False,False,1,0,0,1,Normal
+55923,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55923,200.0,43.0,True,False,False,1,0,0,1,Normal
+55924,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55924,200.0,33.0,True,False,False,1,0,0,1,Normal
+55925,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55925,200.0,29.0,True,False,False,1,0,0,1,Normal
+55926,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,55926,200.0,53.0,True,False,False,1,0,0,1,Normal
+55927,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55927,200.0,33.0,True,False,False,1,0,0,1,Normal
+55928,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55928,200.0,52.0,True,False,False,1,0,0,1,Normal
+55929,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55929,200.0,33.0,True,False,False,1,0,0,1,Normal
+55930,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,55930,200.0,53.0,True,False,False,1,0,0,1,Normal
+55931,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55931,200.0,33.0,True,False,False,1,0,0,1,Normal
+55932,8000,0.0,29.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55932,200.0,50.0,True,False,False,1,0,0,1,Normal
+55933,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,55933,200.0,17.0,True,False,False,1,0,0,1,Normal
+55934,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55934,200.0,33.0,True,False,False,1,0,0,1,Normal
+55935,8000,0.0,29.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55935,200.0,50.0,True,False,False,1,0,0,1,Normal
+55936,8000,0.0,29.0,False,False,True,13,0,1,-1,Shadow/API Attack
+8000,55936,200.0,50.0,True,False,False,1,0,0,1,Normal
+55937,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55937,200.0,44.0,True,False,False,1,0,0,1,Normal
+55938,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55938,200.0,29.0,True,False,False,1,0,0,1,Normal
+55939,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,55939,200.0,17.0,True,False,False,1,0,0,1,Normal
+55940,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55940,200.0,29.0,True,False,False,1,0,0,1,Normal
+55941,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55941,200.0,44.0,True,False,False,1,0,0,1,Normal
+55942,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,55942,200.0,53.0,True,False,False,1,0,0,1,Normal
+55943,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,55943,200.0,33.0,True,False,False,1,0,0,1,Normal
+55944,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55944,200.0,44.0,True,False,False,1,0,0,1,Normal
+55945,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,55945,200.0,33.0,True,False,False,1,0,0,1,Normal
+55946,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,55946,200.0,17.0,True,False,False,1,0,0,1,Normal
+55947,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55947,200.0,29.0,True,False,False,1,0,0,1,Normal
+55948,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55948,200.0,52.0,True,False,False,1,0,0,1,Normal
+55949,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55949,200.0,50.0,True,False,False,1,0,0,1,Normal
+55950,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55950,200.0,29.0,True,False,False,1,0,0,1,Normal
+55951,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55951,200.0,50.0,True,False,False,1,0,0,1,Normal
+55952,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55952,200.0,43.0,True,False,False,1,0,0,1,Normal
+55953,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55953,200.0,29.0,True,False,False,1,0,0,1,Normal
+55954,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55954,200.0,44.0,True,False,False,1,0,0,1,Normal
+55955,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55955,200.0,50.0,True,False,False,1,0,0,1,Normal
+55956,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,55956,200.0,53.0,True,False,False,1,0,0,1,Normal
+55957,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55957,200.0,29.0,True,False,False,1,0,0,1,Normal
+55958,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,55958,200.0,33.0,True,False,False,1,0,0,1,Normal
+55959,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55959,200.0,43.0,True,False,False,1,0,0,1,Normal
+55960,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,55960,200.0,33.0,True,False,False,1,0,0,1,Normal
+55961,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55961,200.0,50.0,True,False,False,1,0,0,1,Normal
+55962,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55962,200.0,44.0,True,False,False,1,0,0,1,Normal
+55963,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55963,200.0,29.0,True,False,False,1,0,0,1,Normal
+55964,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,55964,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+55965,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55965,200.0,50.0,True,False,False,1,0,0,1,Normal
+55966,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55966,200.0,29.0,True,False,False,1,0,0,1,Normal
+55967,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55967,200.0,50.0,True,False,False,1,0,0,1,Normal
+55968,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,55968,200.0,17.0,True,False,False,1,0,0,1,Normal
+55969,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55969,200.0,50.0,True,False,False,1,0,0,1,Normal
+55970,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55970,200.0,52.0,True,False,False,1,0,0,1,Normal
+55971,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55971,200.0,29.0,True,False,False,1,0,0,1,Normal
+55972,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55972,200.0,50.0,True,False,False,1,0,0,1,Normal
+55973,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,55973,200.0,17.0,True,False,False,1,0,0,1,Normal
+55975,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55975,200.0,43.0,True,False,False,1,0,0,1,Normal
+55976,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55976,200.0,29.0,True,False,False,1,0,0,1,Normal
+55977,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,55977,200.0,17.0,True,False,False,1,0,0,1,Normal
+55978,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55978,200.0,50.0,True,False,False,1,0,0,1,Normal
+55979,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55979,200.0,52.0,True,False,False,1,0,0,1,Normal
+55980,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55980,200.0,50.0,True,False,False,1,0,0,1,Normal
+55981,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55981,200.0,50.0,True,False,False,1,0,0,1,Normal
+55982,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,55982,200.0,17.0,True,False,False,1,0,0,1,Normal
+55983,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55983,200.0,50.0,True,False,False,1,0,0,1,Normal
+55984,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,55984,200.0,17.0,True,False,False,1,0,0,1,Normal
+55985,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,55985,200.0,33.0,True,False,False,1,0,0,1,Normal
+55986,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,55986,200.0,17.0,True,False,False,1,0,0,1,Normal
+55987,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55987,200.0,50.0,True,False,False,1,0,0,1,Normal
+55988,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55988,200.0,29.0,True,False,False,1,0,0,1,Normal
+55989,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,55989,200.0,52.0,True,False,False,1,0,0,1,Normal
+55990,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55990,200.0,29.0,True,False,False,1,0,0,1,Normal
+55991,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+55992,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55991,200.0,17.0,True,False,False,1,0,0,1,Normal
+8000,55992,200.0,29.0,True,False,False,1,0,0,1,Normal
+55993,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,55993,200.0,33.0,True,False,False,1,0,0,1,Normal
+55994,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,55994,200.0,42.0,True,False,False,1,0,0,1,Normal
+55995,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55995,200.0,29.0,True,False,False,1,0,0,1,Normal
+55996,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55996,200.0,50.0,True,False,False,1,0,0,1,Normal
+55997,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,55997,200.0,50.0,True,False,False,1,0,0,1,Normal
+55998,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,55998,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+55999,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,55999,200.0,29.0,True,False,False,1,0,0,1,Normal
+56000,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56000,200.0,53.0,True,False,False,1,0,0,1,Normal
+56001,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56001,200.0,33.0,True,False,False,1,0,0,1,Normal
+56002,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56002,200.0,43.0,True,False,False,1,0,0,1,Normal
+56003,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56003,200.0,29.0,True,False,False,1,0,0,1,Normal
+56004,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56004,200.0,33.0,True,False,False,1,0,0,1,Normal
+56005,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56005,200.0,44.0,True,False,False,1,0,0,1,Normal
+56006,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56006,200.0,50.0,True,False,False,1,0,0,1,Normal
+56007,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56007,200.0,53.0,True,False,False,1,0,0,1,Normal
+56008,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56008,200.0,50.0,True,False,False,1,0,0,1,Normal
+56009,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56009,200.0,50.0,True,False,False,1,0,0,1,Normal
+56010,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56010,200.0,17.0,True,False,False,1,0,0,1,Normal
+56011,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56011,200.0,33.0,True,False,False,1,0,0,1,Normal
+56012,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56012,200.0,50.0,True,False,False,1,0,0,1,Normal
+56013,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56013,200.0,17.0,True,False,False,1,0,0,1,Normal
+56014,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56014,200.0,33.0,True,False,False,1,0,0,1,Normal
+56015,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56015,200.0,17.0,True,False,False,1,0,0,1,Normal
+56016,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56016,200.0,50.0,True,False,False,1,0,0,1,Normal
+56017,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56017,200.0,53.0,True,False,False,1,0,0,1,Normal
+56018,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56018,200.0,33.0,True,False,False,1,0,0,1,Normal
+56019,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56019,200.0,17.0,True,False,False,1,0,0,1,Normal
+56020,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56020,200.0,33.0,True,False,False,1,0,0,1,Normal
+56021,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56021,200.0,43.0,True,False,False,1,0,0,1,Normal
+56022,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56022,200.0,29.0,True,False,False,1,0,0,1,Normal
+56023,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56023,200.0,17.0,True,False,False,1,0,0,1,Normal
+56025,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56025,200.0,29.0,True,False,False,1,0,0,1,Normal
+56026,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56026,200.0,43.0,True,False,False,1,0,0,1,Normal
+56027,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56027,200.0,33.0,True,False,False,1,0,0,1,Normal
+56028,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56028,200.0,52.0,True,False,False,1,0,0,1,Normal
+56029,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56029,200.0,29.0,True,False,False,1,0,0,1,Normal
+56030,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56030,200.0,53.0,True,False,False,1,0,0,1,Normal
+56031,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56031,200.0,33.0,True,False,False,1,0,0,1,Normal
+56032,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56032,200.0,53.0,True,False,False,1,0,0,1,Normal
+56033,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56033,200.0,33.0,True,False,False,1,0,0,1,Normal
+56034,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56034,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56035,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56035,200.0,29.0,True,False,False,1,0,0,1,Normal
+56036,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56036,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56037,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56037,200.0,50.0,True,False,False,1,0,0,1,Normal
+56038,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56038,200.0,33.0,True,False,False,1,0,0,1,Normal
+56039,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56039,200.0,53.0,True,False,False,1,0,0,1,Normal
+56040,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56040,200.0,50.0,True,False,False,1,0,0,1,Normal
+56041,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56041,200.0,17.0,True,False,False,1,0,0,1,Normal
+56042,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56042,200.0,50.0,True,False,False,1,0,0,1,Normal
+56043,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56043,200.0,53.0,True,False,False,1,0,0,1,Normal
+56044,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56044,200.0,50.0,True,False,False,1,0,0,1,Normal
+56045,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56045,200.0,53.0,True,False,False,1,0,0,1,Normal
+56046,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56046,200.0,52.0,True,False,False,1,0,0,1,Normal
+56047,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56047,200.0,50.0,True,False,False,1,0,0,1,Normal
+56048,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56048,200.0,43.0,True,False,False,1,0,0,1,Normal
+56049,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56049,200.0,29.0,True,False,False,1,0,0,1,Normal
+56050,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56050,200.0,17.0,True,False,False,1,0,0,1,Normal
+56051,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56051,200.0,50.0,True,False,False,1,0,0,1,Normal
+56053,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56053,200.0,33.0,True,False,False,1,0,0,1,Normal
+56054,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56054,200.0,33.0,True,False,False,1,0,0,1,Normal
+56055,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56055,200.0,17.0,True,False,False,1,0,0,1,Normal
+56056,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56056,200.0,50.0,True,False,False,1,0,0,1,Normal
+56057,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56057,200.0,53.0,True,False,False,1,0,0,1,Normal
+56058,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56058,200.0,33.0,True,False,False,1,0,0,1,Normal
+56059,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56059,200.0,44.0,True,False,False,1,0,0,1,Normal
+56060,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56060,200.0,50.0,True,False,False,1,0,0,1,Normal
+56061,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56061,200.0,53.0,True,False,False,1,0,0,1,Normal
+56062,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56062,200.0,29.0,True,False,False,1,0,0,1,Normal
+56063,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56063,200.0,43.0,True,False,False,1,0,0,1,Normal
+56064,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56064,200.0,50.0,True,False,False,1,0,0,1,Normal
+56065,8000,0.0,29.0,False,False,True,13,0,1,1,Normal
+8000,56065,200.0,50.0,True,False,False,1,0,0,1,Normal
+56066,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56066,200.0,17.0,True,False,False,1,0,0,1,Normal
+56067,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56067,200.0,29.0,True,False,False,1,0,0,1,Normal
+56068,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56068,200.0,51.0,True,False,False,1,0,0,1,Normal
+56069,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56069,200.0,53.0,True,False,False,1,0,0,1,Normal
+56070,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56070,200.0,33.0,True,False,False,1,0,0,1,Normal
+56071,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56071,200.0,17.0,True,False,False,1,0,0,1,Normal
+56072,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56072,200.0,29.0,True,False,False,1,0,0,1,Normal
+56073,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56073,200.0,29.0,True,False,False,1,0,0,1,Normal
+56074,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56074,200.0,42.0,True,False,False,1,0,0,1,Normal
+56075,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56075,200.0,51.0,True,False,False,1,0,0,1,Normal
+56076,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56076,200.0,51.0,True,False,False,1,0,0,1,Normal
+56077,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56077,200.0,17.0,True,False,False,1,0,0,1,Normal
+56078,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56078,200.0,33.0,True,False,False,1,0,0,1,Normal
+56079,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56079,200.0,29.0,True,False,False,1,0,0,1,Normal
+56080,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56080,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56081,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56081,200.0,29.0,True,False,False,1,0,0,1,Normal
+56082,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56082,200.0,53.0,True,False,False,1,0,0,1,Normal
+56083,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56083,200.0,51.0,True,False,False,1,0,0,1,Normal
+56084,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56084,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56085,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56085,200.0,33.0,True,False,False,1,0,0,1,Normal
+56086,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56086,200.0,53.0,True,False,False,1,0,0,1,Normal
+56087,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56087,200.0,33.0,True,False,False,1,0,0,1,Normal
+56088,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56088,200.0,51.0,True,False,False,1,0,0,1,Normal
+56089,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56089,200.0,43.0,True,False,False,1,0,0,1,Normal
+56090,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56090,200.0,29.0,True,False,False,1,0,0,1,Normal
+56091,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+56092,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56091,200.0,17.0,True,False,False,1,0,0,1,Normal
+8000,56092,200.0,33.0,True,False,False,1,0,0,1,Normal
+56093,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56093,200.0,33.0,True,False,False,1,0,0,1,Normal
+56094,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56094,200.0,53.0,True,False,False,1,0,0,1,Normal
+56095,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56095,200.0,33.0,True,False,False,1,0,0,1,Normal
+56096,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56096,200.0,33.0,True,False,False,1,0,0,1,Normal
+56097,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56097,200.0,43.0,True,False,False,1,0,0,1,Normal
+56098,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+56099,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56098,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+8000,56099,200.0,51.0,True,False,False,1,0,0,1,Normal
+56100,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56100,200.0,51.0,True,False,False,1,0,0,1,Normal
+56101,8000,0.0,29.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56101,200.0,52.0,True,False,False,1,0,0,1,Normal
+56102,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56102,200.0,33.0,True,False,False,1,0,0,1,Normal
+56103,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56103,200.0,43.0,True,False,False,1,0,0,1,Normal
+56104,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56104,200.0,29.0,True,False,False,1,0,0,1,Normal
+56105,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+56106,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56105,200.0,51.0,True,False,False,1,0,0,1,Normal
+8000,56106,200.0,53.0,True,False,False,1,0,0,1,Normal
+56107,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56107,200.0,17.0,True,False,False,1,0,0,1,Normal
+56108,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56108,200.0,29.0,True,False,False,1,0,0,1,Normal
+56109,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+56110,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56110,200.0,17.0,True,False,False,1,0,0,1,Normal
+8000,56109,200.0,51.0,True,False,False,1,0,0,1,Normal
+56111,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56111,200.0,29.0,True,False,False,1,0,0,1,Normal
+56112,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+56113,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56112,200.0,53.0,True,False,False,1,0,0,1,Normal
+8000,56113,200.0,51.0,True,False,False,1,0,0,1,Normal
+56114,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56114,200.0,29.0,True,False,False,1,0,0,1,Normal
+56115,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56115,200.0,53.0,True,False,False,1,0,0,1,Normal
+56116,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56116,200.0,29.0,True,False,False,1,0,0,1,Normal
+56117,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56117,200.0,17.0,True,False,False,1,0,0,1,Normal
+56118,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56118,200.0,29.0,True,False,False,1,0,0,1,Normal
+56119,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56119,200.0,17.0,True,False,False,1,0,0,1,Normal
+56120,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56120,200.0,29.0,True,False,False,1,0,0,1,Normal
+56121,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56121,200.0,51.0,True,False,False,1,0,0,1,Normal
+56122,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56122,200.0,53.0,True,False,False,1,0,0,1,Normal
+56123,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56123,200.0,51.0,True,False,False,1,0,0,1,Normal
+56124,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56124,200.0,33.0,True,False,False,1,0,0,1,Normal
+56125,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56125,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56126,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56126,200.0,51.0,True,False,False,1,0,0,1,Normal
+56127,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56127,200.0,53.0,True,False,False,1,0,0,1,Normal
+56128,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56128,200.0,33.0,True,False,False,1,0,0,1,Normal
+56129,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56129,200.0,29.0,True,False,False,1,0,0,1,Normal
+56130,8000,0.0,29.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56130,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56131,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56131,200.0,33.0,True,False,False,1,0,0,1,Normal
+56132,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56132,200.0,51.0,True,False,False,1,0,0,1,Normal
+56133,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56133,200.0,17.0,True,False,False,1,0,0,1,Normal
+56134,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56134,200.0,29.0,True,False,False,1,0,0,1,Normal
+56135,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56135,200.0,17.0,True,False,False,1,0,0,1,Normal
+56136,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56136,200.0,51.0,True,False,False,1,0,0,1,Normal
+56137,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56137,200.0,51.0,True,False,False,1,0,0,1,Normal
+56138,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56138,200.0,17.0,True,False,False,1,0,0,1,Normal
+56139,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56139,200.0,29.0,True,False,False,1,0,0,1,Normal
+56140,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56140,200.0,17.0,True,False,False,1,0,0,1,Normal
+56141,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56141,200.0,33.0,True,False,False,1,0,0,1,Normal
+56142,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56142,200.0,51.0,True,False,False,1,0,0,1,Normal
+56143,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56143,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56144,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56144,200.0,29.0,True,False,False,1,0,0,1,Normal
+56145,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56145,200.0,33.0,True,False,False,1,0,0,1,Normal
+56146,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56146,200.0,17.0,True,False,False,1,0,0,1,Normal
+56147,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56147,200.0,51.0,True,False,False,1,0,0,1,Normal
+56148,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56148,200.0,29.0,True,False,False,1,0,0,1,Normal
+56149,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56149,200.0,54.0,True,False,False,1,0,0,1,Normal
+56150,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56150,200.0,29.0,True,False,False,1,0,0,1,Normal
+56151,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56151,200.0,54.0,True,False,False,1,0,0,1,Normal
+56153,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56153,200.0,51.0,True,False,False,1,0,0,1,Normal
+56154,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56154,200.0,43.0,True,False,False,1,0,0,1,Normal
+56155,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56155,200.0,29.0,True,False,False,1,0,0,1,Normal
+56156,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56156,200.0,54.0,True,False,False,1,0,0,1,Normal
+56157,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56157,200.0,51.0,True,False,False,1,0,0,1,Normal
+56158,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+56159,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56158,200.0,16.0,True,False,False,1,0,0,1,Normal
+8000,56159,200.0,33.0,True,False,False,1,0,0,1,Normal
+56160,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56160,200.0,29.0,True,False,False,1,0,0,1,Normal
+56161,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56161,200.0,51.0,True,False,False,1,0,0,1,Normal
+56162,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56162,200.0,54.0,True,False,False,1,0,0,1,Normal
+56163,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56163,200.0,51.0,True,False,False,1,0,0,1,Normal
+56164,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56164,200.0,42.0,True,False,False,1,0,0,1,Normal
+56165,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56165,200.0,33.0,True,False,False,1,0,0,1,Normal
+56166,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56166,200.0,54.0,True,False,False,1,0,0,1,Normal
+56167,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56167,200.0,51.0,True,False,False,1,0,0,1,Normal
+56168,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56168,200.0,43.0,True,False,False,1,0,0,1,Normal
+56169,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56169,200.0,33.0,True,False,False,1,0,0,1,Normal
+56170,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56170,200.0,51.0,True,False,False,1,0,0,1,Normal
+56171,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56171,200.0,51.0,True,False,False,1,0,0,1,Normal
+56172,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56172,200.0,44.0,True,False,False,1,0,0,1,Normal
+56173,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56173,200.0,51.0,True,False,False,1,0,0,1,Normal
+56174,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56174,200.0,16.0,True,False,False,1,0,0,1,Normal
+56175,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56175,200.0,29.0,True,False,False,1,0,0,1,Normal
+56176,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56176,200.0,51.0,True,False,False,1,0,0,1,Normal
+56177,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56177,200.0,54.0,True,False,False,1,0,0,1,Normal
+56178,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56178,200.0,33.0,True,False,False,1,0,0,1,Normal
+56179,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56179,200.0,33.0,True,False,False,1,0,0,1,Normal
+56180,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56180,200.0,44.0,True,False,False,1,0,0,1,Normal
+56181,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56181,200.0,51.0,True,False,False,1,0,0,1,Normal
+56182,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56182,200.0,54.0,True,False,False,1,0,0,1,Normal
+56183,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56183,200.0,33.0,True,False,False,1,0,0,1,Normal
+56184,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56184,200.0,43.0,True,False,False,1,0,0,1,Normal
+56185,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56185,200.0,33.0,True,False,False,1,0,0,1,Normal
+56186,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56186,200.0,33.0,True,False,False,1,0,0,1,Normal
+56187,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56187,200.0,17.0,True,False,False,1,0,0,1,Normal
+56188,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56188,200.0,51.0,True,False,False,1,0,0,1,Normal
+56189,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56189,200.0,33.0,True,False,False,1,0,0,1,Normal
+56190,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56190,200.0,53.0,True,False,False,1,0,0,1,Normal
+56191,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56191,200.0,29.0,True,False,False,1,0,0,1,Normal
+56192,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56192,200.0,54.0,True,False,False,1,0,0,1,Normal
+56193,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56193,200.0,33.0,True,False,False,1,0,0,1,Normal
+56194,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56194,200.0,29.0,True,False,False,1,0,0,1,Normal
+56195,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56195,200.0,54.0,True,False,False,1,0,0,1,Normal
+56196,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56196,200.0,33.0,True,False,False,1,0,0,1,Normal
+56197,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56197,200.0,29.0,True,False,False,1,0,0,1,Normal
+56198,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+56199,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56199,200.0,29.0,True,False,False,1,0,0,1,Normal
+8000,56198,200.0,54.0,True,False,False,1,0,0,1,Normal
+56200,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56200,200.0,33.0,True,False,False,1,0,0,1,Normal
+56201,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56201,200.0,54.0,True,False,False,1,0,0,1,Normal
+56202,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56202,200.0,51.0,True,False,False,1,0,0,1,Normal
+56203,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56203,200.0,43.0,True,False,False,1,0,0,1,Normal
+56204,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56204,200.0,54.0,True,False,False,1,0,0,1,Normal
+56205,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56205,200.0,33.0,True,False,False,1,0,0,1,Normal
+56206,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56206,200.0,33.0,True,False,False,1,0,0,1,Normal
+56207,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56207,200.0,44.0,True,False,False,1,0,0,1,Normal
+56208,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56208,200.0,51.0,True,False,False,1,0,0,1,Normal
+56209,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56209,200.0,51.0,True,False,False,1,0,0,1,Normal
+56210,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56210,200.0,43.0,True,False,False,1,0,0,1,Normal
+56211,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56211,200.0,51.0,True,False,False,1,0,0,1,Normal
+56212,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56212,200.0,43.0,True,False,False,1,0,0,1,Normal
+56213,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56213,200.0,51.0,True,False,False,1,0,0,1,Normal
+56214,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56214,200.0,29.0,True,False,False,1,0,0,1,Normal
+56215,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56215,200.0,17.0,True,False,False,1,0,0,1,Normal
+56216,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56216,200.0,51.0,True,False,False,1,0,0,1,Normal
+56217,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56217,200.0,51.0,True,False,False,1,0,0,1,Normal
+56218,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56218,200.0,51.0,True,False,False,1,0,0,1,Normal
+56219,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56219,200.0,54.0,True,False,False,1,0,0,1,Normal
+56220,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56220,200.0,29.0,True,False,False,1,0,0,1,Normal
+56221,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56221,200.0,54.0,True,False,False,1,0,0,1,Normal
+56222,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56222,200.0,29.0,True,False,False,1,0,0,1,Normal
+56223,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56223,200.0,29.0,True,False,False,1,0,0,1,Normal
+56224,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56224,200.0,54.0,True,False,False,1,0,0,1,Normal
+56225,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56225,200.0,29.0,True,False,False,1,0,0,1,Normal
+56226,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56226,200.0,54.0,True,False,False,1,0,0,1,Normal
+56227,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56227,200.0,29.0,True,False,False,1,0,0,1,Normal
+56228,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56228,200.0,54.0,True,False,False,1,0,0,1,Normal
+56229,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56229,200.0,51.0,True,False,False,1,0,0,1,Normal
+56230,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56230,200.0,33.0,True,False,False,1,0,0,1,Normal
+56231,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56231,200.0,17.0,True,False,False,1,0,0,1,Normal
+56232,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56232,200.0,51.0,True,False,False,1,0,0,1,Normal
+56233,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56233,200.0,33.0,True,False,False,1,0,0,1,Normal
+56234,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56234,200.0,17.0,True,False,False,1,0,0,1,Normal
+56235,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56235,200.0,29.0,True,False,False,1,0,0,1,Normal
+56236,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56236,200.0,17.0,True,False,False,1,0,0,1,Normal
+56237,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56237,200.0,29.0,True,False,False,1,0,0,1,Normal
+56238,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56238,200.0,17.0,True,False,False,1,0,0,1,Normal
+56239,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56239,200.0,51.0,True,False,False,1,0,0,1,Normal
+56240,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56240,200.0,17.0,True,False,False,1,0,0,1,Normal
+56241,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56241,200.0,33.0,True,False,False,1,0,0,1,Normal
+56242,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56242,200.0,54.0,True,False,False,1,0,0,1,Normal
+56243,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56243,200.0,29.0,True,False,False,1,0,0,1,Normal
+56244,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56244,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56245,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56245,200.0,33.0,True,False,False,1,0,0,1,Normal
+56246,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56246,200.0,17.0,True,False,False,1,0,0,1,Normal
+56247,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56247,200.0,33.0,True,False,False,1,0,0,1,Normal
+56248,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56248,200.0,17.0,True,False,False,1,0,0,1,Normal
+56249,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56249,200.0,29.0,True,False,False,1,0,0,1,Normal
+56250,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56250,200.0,44.0,True,False,False,1,0,0,1,Normal
+56251,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56251,200.0,51.0,True,False,False,1,0,0,1,Normal
+56252,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56252,200.0,44.0,True,False,False,1,0,0,1,Normal
+56253,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56253,200.0,29.0,True,False,False,1,0,0,1,Normal
+56254,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56254,200.0,29.0,True,False,False,1,0,0,1,Normal
+56255,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56255,200.0,53.0,True,False,False,1,0,0,1,Normal
+56256,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56256,200.0,29.0,True,False,False,1,0,0,1,Normal
+56257,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56257,200.0,29.0,True,False,False,1,0,0,1,Normal
+56258,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56258,200.0,17.0,True,False,False,1,0,0,1,Normal
+56259,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56259,200.0,33.0,True,False,False,1,0,0,1,Normal
+56260,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56260,200.0,43.0,True,False,False,1,0,0,1,Normal
+56261,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56261,200.0,29.0,True,False,False,1,0,0,1,Normal
+56262,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+56263,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56262,200.0,43.0,True,False,False,1,0,0,1,Normal
+8000,56263,200.0,33.0,True,False,False,1,0,0,1,Normal
+56265,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56265,200.0,51.0,True,False,False,1,0,0,1,Normal
+56266,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56266,200.0,43.0,True,False,False,1,0,0,1,Normal
+56267,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56267,200.0,54.0,True,False,False,1,0,0,1,Normal
+56268,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56268,200.0,29.0,True,False,False,1,0,0,1,Normal
+56269,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+56270,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56270,200.0,33.0,True,False,False,1,0,0,1,Normal
+8000,56269,200.0,54.0,True,False,False,1,0,0,1,Normal
+56271,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56271,200.0,51.0,True,False,False,1,0,0,1,Normal
+56272,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+56273,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56272,200.0,44.0,True,False,False,1,0,0,1,Normal
+8000,56273,200.0,51.0,True,False,False,1,0,0,1,Normal
+56274,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56274,200.0,51.0,True,False,False,1,0,0,1,Normal
+56275,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56275,200.0,29.0,True,False,False,1,0,0,1,Normal
+56276,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56276,200.0,17.0,True,False,False,1,0,0,1,Normal
+56277,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56277,200.0,33.0,True,False,False,1,0,0,1,Normal
+56278,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56278,200.0,29.0,True,False,False,1,0,0,1,Normal
+56279,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56279,200.0,29.0,True,False,False,1,0,0,1,Normal
+56280,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56280,200.0,33.0,True,False,False,1,0,0,1,Normal
+56281,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56281,200.0,44.0,True,False,False,1,0,0,1,Normal
+56282,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56282,200.0,29.0,True,False,False,1,0,0,1,Normal
+56283,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56283,200.0,29.0,True,False,False,1,0,0,1,Normal
+56284,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56284,200.0,43.0,True,False,False,1,0,0,1,Normal
+56285,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56285,200.0,51.0,True,False,False,1,0,0,1,Normal
+56286,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56286,200.0,54.0,True,False,False,1,0,0,1,Normal
+56287,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56287,200.0,29.0,True,False,False,1,0,0,1,Normal
+56288,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56288,200.0,17.0,True,False,False,1,0,0,1,Normal
+56289,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56289,200.0,33.0,True,False,False,1,0,0,1,Normal
+56290,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56290,200.0,43.0,True,False,False,1,0,0,1,Normal
+56291,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56291,200.0,29.0,True,False,False,1,0,0,1,Normal
+56292,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56292,200.0,51.0,True,False,False,1,0,0,1,Normal
+56293,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56293,200.0,51.0,True,False,False,1,0,0,1,Normal
+56294,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56294,200.0,54.0,True,False,False,1,0,0,1,Normal
+56295,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56295,200.0,29.0,True,False,False,1,0,0,1,Normal
+56296,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56296,200.0,54.0,True,False,False,1,0,0,1,Normal
+56297,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56297,200.0,29.0,True,False,False,1,0,0,1,Normal
+56298,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56298,200.0,43.0,True,False,False,1,0,0,1,Normal
+56299,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56299,200.0,33.0,True,False,False,1,0,0,1,Normal
+56300,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56300,200.0,51.0,True,False,False,1,0,0,1,Normal
+56301,8000,0.0,30.0,False,False,True,13,1,0,1,Normal
+8000,56301,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56302,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56302,200.0,51.0,True,False,False,1,0,0,1,Normal
+56303,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56303,200.0,51.0,True,False,False,1,0,0,1,Normal
+56304,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56304,200.0,54.0,True,False,False,1,0,0,1,Normal
+56305,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56305,200.0,33.0,True,False,False,1,0,0,1,Normal
+56306,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56306,200.0,29.0,True,False,False,1,0,0,1,Normal
+56307,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56307,200.0,44.0,True,False,False,1,0,0,1,Normal
+56308,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56308,200.0,43.0,True,False,False,1,0,0,1,Normal
+56309,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56309,200.0,33.0,True,False,False,1,0,0,1,Normal
+56310,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56310,200.0,43.0,True,False,False,1,0,0,1,Normal
+56311,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56311,200.0,29.0,True,False,False,1,0,0,1,Normal
+56312,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56312,200.0,29.0,True,False,False,1,0,0,1,Normal
+56313,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56313,200.0,17.0,True,False,False,1,0,0,1,Normal
+56314,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56314,200.0,29.0,True,False,False,1,0,0,1,Normal
+56315,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56315,200.0,54.0,True,False,False,1,0,0,1,Normal
+56316,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56316,200.0,51.0,True,False,False,1,0,0,1,Normal
+56317,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56317,200.0,51.0,True,False,False,1,0,0,1,Normal
+56318,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56318,200.0,54.0,True,False,False,1,0,0,1,Normal
+56319,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56319,200.0,33.0,True,False,False,1,0,0,1,Normal
+56320,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56320,200.0,29.0,True,False,False,1,0,0,1,Normal
+56321,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56321,200.0,17.0,True,False,False,1,0,0,1,Normal
+56322,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56322,200.0,33.0,True,False,False,1,0,0,1,Normal
+56323,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56323,200.0,29.0,True,False,False,1,0,0,1,Normal
+56324,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56324,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56325,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56325,200.0,33.0,True,False,False,1,0,0,1,Normal
+56326,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56326,200.0,44.0,True,False,False,1,0,0,1,Normal
+56327,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56327,200.0,33.0,True,False,False,1,0,0,1,Normal
+56328,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56328,200.0,51.0,True,False,False,1,0,0,1,Normal
+56329,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56329,200.0,17.0,True,False,False,1,0,0,1,Normal
+56330,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56330,200.0,33.0,True,False,False,1,0,0,1,Normal
+56331,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56331,200.0,17.0,True,False,False,1,0,0,1,Normal
+56332,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56332,200.0,51.0,True,False,False,1,0,0,1,Normal
+56333,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56333,200.0,17.0,True,False,False,1,0,0,1,Normal
+56334,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56334,200.0,33.0,True,False,False,1,0,0,1,Normal
+56335,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56335,200.0,17.0,True,False,False,1,0,0,1,Normal
+56336,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56336,200.0,33.0,True,False,False,1,0,0,1,Normal
+56337,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56337,200.0,51.0,True,False,False,1,0,0,1,Normal
+56338,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56338,200.0,53.0,True,False,False,1,0,0,1,Normal
+56339,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56339,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56340,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56340,200.0,51.0,True,False,False,1,0,0,1,Normal
+56341,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56341,200.0,29.0,True,False,False,1,0,0,1,Normal
+56342,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56342,200.0,17.0,True,False,False,1,0,0,1,Normal
+56343,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56343,200.0,29.0,True,False,False,1,0,0,1,Normal
+56344,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56344,200.0,54.0,True,False,False,1,0,0,1,Normal
+56345,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56345,200.0,51.0,True,False,False,1,0,0,1,Normal
+56346,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56346,200.0,51.0,True,False,False,1,0,0,1,Normal
+56347,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56347,200.0,54.0,True,False,False,1,0,0,1,Normal
+56348,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56348,200.0,51.0,True,False,False,1,0,0,1,Normal
+56349,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56349,200.0,54.0,True,False,False,1,0,0,1,Normal
+56350,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56350,200.0,33.0,True,False,False,1,0,0,1,Normal
+56351,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56351,200.0,33.0,True,False,False,1,0,0,1,Normal
+56352,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56352,200.0,44.0,True,False,False,1,0,0,1,Normal
+56353,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56353,200.0,51.0,True,False,False,1,0,0,1,Normal
+56354,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56354,200.0,17.0,True,False,False,1,0,0,1,Normal
+56355,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56355,200.0,33.0,True,False,False,1,0,0,1,Normal
+56356,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56356,200.0,17.0,True,False,False,1,0,0,1,Normal
+56357,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56357,200.0,29.0,True,False,False,1,0,0,1,Normal
+56358,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56358,200.0,33.0,True,False,False,1,0,0,1,Normal
+56359,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56359,200.0,54.0,True,False,False,1,0,0,1,Normal
+56360,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56360,200.0,33.0,True,False,False,1,0,0,1,Normal
+56361,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56361,200.0,29.0,True,False,False,1,0,0,1,Normal
+56363,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56363,200.0,43.0,True,False,False,1,0,0,1,Normal
+56364,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56364,200.0,29.0,True,False,False,1,0,0,1,Normal
+56365,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56365,200.0,33.0,True,False,False,1,0,0,1,Normal
+56366,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56366,200.0,43.0,True,False,False,1,0,0,1,Normal
+56367,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56367,200.0,33.0,True,False,False,1,0,0,1,Normal
+56368,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56368,200.0,29.0,True,False,False,1,0,0,1,Normal
+56369,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56369,200.0,44.0,True,False,False,1,0,0,1,Normal
+56370,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56370,200.0,29.0,True,False,False,1,0,0,1,Normal
+56371,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56371,200.0,43.0,True,False,False,1,0,0,1,Normal
+56372,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56372,200.0,33.0,True,False,False,1,0,0,1,Normal
+56373,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56373,200.0,51.0,True,False,False,1,0,0,1,Normal
+56374,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56374,200.0,51.0,True,False,False,1,0,0,1,Normal
+56375,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56375,200.0,43.0,True,False,False,1,0,0,1,Normal
+56376,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56376,200.0,29.0,True,False,False,1,0,0,1,Normal
+56377,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56377,200.0,51.0,True,False,False,1,0,0,1,Normal
+56378,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56378,200.0,29.0,True,False,False,1,0,0,1,Normal
+56379,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56379,200.0,17.0,True,False,False,1,0,0,1,Normal
+56380,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56380,200.0,33.0,True,False,False,1,0,0,1,Normal
+56381,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56381,200.0,33.0,True,False,False,1,0,0,1,Normal
+56382,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56382,200.0,43.0,True,False,False,1,0,0,1,Normal
+56383,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56383,200.0,29.0,True,False,False,1,0,0,1,Normal
+56384,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56384,200.0,29.0,True,False,False,1,0,0,1,Normal
+56385,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56385,200.0,44.0,True,False,False,1,0,0,1,Normal
+56386,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56386,200.0,29.0,True,False,False,1,0,0,1,Normal
+56387,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56387,200.0,43.0,True,False,False,1,0,0,1,Normal
+56388,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56388,200.0,29.0,True,False,False,1,0,0,1,Normal
+56389,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56389,200.0,54.0,True,False,False,1,0,0,1,Normal
+56390,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56390,200.0,51.0,True,False,False,1,0,0,1,Normal
+56391,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56391,200.0,43.0,True,False,False,1,0,0,1,Normal
+56392,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56392,200.0,29.0,True,False,False,1,0,0,1,Normal
+56393,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56393,200.0,29.0,True,False,False,1,0,0,1,Normal
+56394,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56394,200.0,51.0,True,False,False,1,0,0,1,Normal
+56395,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56395,200.0,44.0,True,False,False,1,0,0,1,Normal
+56396,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56396,200.0,51.0,True,False,False,1,0,0,1,Normal
+56397,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56397,200.0,54.0,True,False,False,1,0,0,1,Normal
+56398,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56398,200.0,29.0,True,False,False,1,0,0,1,Normal
+56399,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56399,200.0,54.0,True,False,False,1,0,0,1,Normal
+56400,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56400,200.0,33.0,True,False,False,1,0,0,1,Normal
+56401,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56401,200.0,17.0,True,False,False,1,0,0,1,Normal
+56402,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56402,200.0,51.0,True,False,False,1,0,0,1,Normal
+56403,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56403,200.0,17.0,True,False,False,1,0,0,1,Normal
+56404,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56404,200.0,29.0,True,False,False,1,0,0,1,Normal
+56405,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56405,200.0,43.0,True,False,False,1,0,0,1,Normal
+56406,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56406,200.0,51.0,True,False,False,1,0,0,1,Normal
+56407,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56407,200.0,51.0,True,False,False,1,0,0,1,Normal
+56408,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56408,200.0,43.0,True,False,False,1,0,0,1,Normal
+56409,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56409,200.0,51.0,True,False,False,1,0,0,1,Normal
+56410,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56410,200.0,51.0,True,False,False,1,0,0,1,Normal
+56411,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56411,200.0,17.0,True,False,False,1,0,0,1,Normal
+56412,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56412,200.0,29.0,True,False,False,1,0,0,1,Normal
+56413,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56413,200.0,51.0,True,False,False,1,0,0,1,Normal
+56414,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56414,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56415,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56415,200.0,33.0,True,False,False,1,0,0,1,Normal
+56416,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56416,200.0,29.0,True,False,False,1,0,0,1,Normal
+56417,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56417,200.0,33.0,True,False,False,1,0,0,1,Normal
+56418,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56418,200.0,54.0,True,False,False,1,0,0,1,Normal
+56419,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56419,200.0,33.0,True,False,False,1,0,0,1,Normal
+56420,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56420,200.0,33.0,True,False,False,1,0,0,1,Normal
+56421,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56421,200.0,54.0,True,False,False,1,0,0,1,Normal
+56422,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56422,200.0,29.0,True,False,False,1,0,0,1,Normal
+56423,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56423,200.0,53.0,True,False,False,1,0,0,1,Normal
+56424,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56424,200.0,33.0,True,False,False,1,0,0,1,Normal
+56425,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56425,200.0,54.0,True,False,False,1,0,0,1,Normal
+56426,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56426,200.0,29.0,True,False,False,1,0,0,1,Normal
+56427,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56427,200.0,54.0,True,False,False,1,0,0,1,Normal
+56428,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56428,200.0,51.0,True,False,False,1,0,0,1,Normal
+56429,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56429,200.0,51.0,True,False,False,1,0,0,1,Normal
+56430,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56430,200.0,17.0,True,False,False,1,0,0,1,Normal
+56431,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56431,200.0,29.0,True,False,False,1,0,0,1,Normal
+56432,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56432,200.0,43.0,True,False,False,1,0,0,1,Normal
+56433,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56433,200.0,33.0,True,False,False,1,0,0,1,Normal
+56434,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56434,200.0,43.0,True,False,False,1,0,0,1,Normal
+56435,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56435,200.0,29.0,True,False,False,1,0,0,1,Normal
+56436,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56436,200.0,29.0,True,False,False,1,0,0,1,Normal
+56437,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56437,200.0,29.0,True,False,False,1,0,0,1,Normal
+56438,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56438,200.0,43.0,True,False,False,1,0,0,1,Normal
+56439,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56439,200.0,29.0,True,False,False,1,0,0,1,Normal
+56440,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56440,200.0,29.0,True,False,False,1,0,0,1,Normal
+56441,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56441,200.0,17.0,True,False,False,1,0,0,1,Normal
+56442,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56442,200.0,51.0,True,False,False,1,0,0,1,Normal
+56443,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56443,200.0,33.0,True,False,False,1,0,0,1,Normal
+56444,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56444,200.0,54.0,True,False,False,1,0,0,1,Normal
+56445,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56445,200.0,29.0,True,False,False,1,0,0,1,Normal
+56446,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56446,200.0,33.0,True,False,False,1,0,0,1,Normal
+56447,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56447,200.0,53.0,True,False,False,1,0,0,1,Normal
+56448,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56448,200.0,29.0,True,False,False,1,0,0,1,Normal
+56449,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56449,200.0,29.0,True,False,False,1,0,0,1,Normal
+56450,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56450,200.0,43.0,True,False,False,1,0,0,1,Normal
+56451,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56451,200.0,51.0,True,False,False,1,0,0,1,Normal
+56452,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56452,200.0,33.0,True,False,False,1,0,0,1,Normal
+56453,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56453,200.0,51.0,True,False,False,1,0,0,1,Normal
+56454,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56454,200.0,17.0,True,False,False,1,0,0,1,Normal
+56455,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56455,200.0,29.0,True,False,False,1,0,0,1,Normal
+56456,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56456,200.0,44.0,True,False,False,1,0,0,1,Normal
+56457,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56457,200.0,29.0,True,False,False,1,0,0,1,Normal
+56458,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56458,200.0,33.0,True,False,False,1,0,0,1,Normal
+56459,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56459,200.0,43.0,True,False,False,1,0,0,1,Normal
+56460,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56460,200.0,51.0,True,False,False,1,0,0,1,Normal
+56461,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56461,200.0,54.0,True,False,False,1,0,0,1,Normal
+56462,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56462,200.0,51.0,True,False,False,1,0,0,1,Normal
+56463,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56463,200.0,17.0,True,False,False,1,0,0,1,Normal
+56464,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56464,200.0,33.0,True,False,False,1,0,0,1,Normal
+56465,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56465,200.0,43.0,True,False,False,1,0,0,1,Normal
+56466,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56466,200.0,29.0,True,False,False,1,0,0,1,Normal
+56467,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56467,200.0,29.0,True,False,False,1,0,0,1,Normal
+56468,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56468,200.0,17.0,True,False,False,1,0,0,1,Normal
+56470,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56470,200.0,29.0,True,False,False,1,0,0,1,Normal
+56471,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56471,200.0,54.0,True,False,False,1,0,0,1,Normal
+56472,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56472,200.0,33.0,True,False,False,1,0,0,1,Normal
+56473,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56473,200.0,17.0,True,False,False,1,0,0,1,Normal
+56474,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56474,200.0,51.0,True,False,False,1,0,0,1,Normal
+56475,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56475,200.0,54.0,True,False,False,1,0,0,1,Normal
+56476,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56476,200.0,51.0,True,False,False,1,0,0,1,Normal
+56477,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56477,200.0,33.0,True,False,False,1,0,0,1,Normal
+56478,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56478,200.0,54.0,True,False,False,1,0,0,1,Normal
+56479,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56479,200.0,29.0,True,False,False,1,0,0,1,Normal
+56480,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56480,200.0,42.0,True,False,False,1,0,0,1,Normal
+56481,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56481,200.0,29.0,True,False,False,1,0,0,1,Normal
+56482,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+56483,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56483,200.0,17.0,True,False,False,1,0,0,1,Normal
+8000,56482,200.0,51.0,True,False,False,1,0,0,1,Normal
+56484,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56484,200.0,29.0,True,False,False,1,0,0,1,Normal
+56485,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56485,200.0,44.0,True,False,False,1,0,0,1,Normal
+56486,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56486,200.0,51.0,True,False,False,1,0,0,1,Normal
+56487,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56487,200.0,43.0,True,False,False,1,0,0,1,Normal
+56488,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56488,200.0,51.0,True,False,False,1,0,0,1,Normal
+56489,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56489,200.0,33.0,True,False,False,1,0,0,1,Normal
+56490,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56490,200.0,17.0,True,False,False,1,0,0,1,Normal
+56491,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56491,200.0,33.0,True,False,False,1,0,0,1,Normal
+56492,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56492,200.0,29.0,True,False,False,1,0,0,1,Normal
+56493,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56493,200.0,33.0,True,False,False,1,0,0,1,Normal
+56494,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56494,200.0,43.0,True,False,False,1,0,0,1,Normal
+56495,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56495,200.0,51.0,True,False,False,1,0,0,1,Normal
+56496,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56496,200.0,44.0,True,False,False,1,0,0,1,Normal
+56497,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56497,200.0,51.0,True,False,False,1,0,0,1,Normal
+56498,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56498,200.0,33.0,True,False,False,1,0,0,1,Normal
+56499,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56499,200.0,54.0,True,False,False,1,0,0,1,Normal
+56500,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56500,200.0,51.0,True,False,False,1,0,0,1,Normal
+56501,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56501,200.0,44.0,True,False,False,1,0,0,1,Normal
+56502,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56502,200.0,33.0,True,False,False,1,0,0,1,Normal
+56503,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+56504,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56504,200.0,54.0,True,False,False,1,0,0,1,Normal
+8000,56503,200.0,33.0,True,False,False,1,0,0,1,Normal
+56505,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56505,200.0,51.0,True,False,False,1,0,0,1,Normal
+56506,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56506,200.0,54.0,True,False,False,1,0,0,1,Normal
+56507,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56507,200.0,33.0,True,False,False,1,0,0,1,Normal
+56508,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56508,200.0,51.0,True,False,False,1,0,0,1,Normal
+56509,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56509,200.0,43.0,True,False,False,1,0,0,1,Normal
+56510,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56510,200.0,33.0,True,False,False,1,0,0,1,Normal
+56511,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56511,200.0,51.0,True,False,False,1,0,0,1,Normal
+56512,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56512,200.0,17.0,True,False,False,1,0,0,1,Normal
+56513,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56513,200.0,33.0,True,False,False,1,0,0,1,Normal
+56514,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56514,200.0,33.0,True,False,False,1,0,0,1,Normal
+56515,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56515,200.0,43.0,True,False,False,1,0,0,1,Normal
+56516,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56516,200.0,33.0,True,False,False,1,0,0,1,Normal
+56517,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56517,200.0,54.0,True,False,False,1,0,0,1,Normal
+56518,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56518,200.0,33.0,True,False,False,1,0,0,1,Normal
+56519,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56519,200.0,43.0,True,False,False,1,0,0,1,Normal
+56520,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56520,200.0,29.0,True,False,False,1,0,0,1,Normal
+56521,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56521,200.0,51.0,True,False,False,1,0,0,1,Normal
+56522,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56522,200.0,33.0,True,False,False,1,0,0,1,Normal
+56523,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56523,200.0,54.0,True,False,False,1,0,0,1,Normal
+56524,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56524,200.0,51.0,True,False,False,1,0,0,1,Normal
+56525,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56525,200.0,33.0,True,False,False,1,0,0,1,Normal
+56526,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56526,200.0,51.0,True,False,False,1,0,0,1,Normal
+56527,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56527,200.0,44.0,True,False,False,1,0,0,1,Normal
+56528,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56528,200.0,33.0,True,False,False,1,0,0,1,Normal
+56529,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56529,200.0,33.0,True,False,False,1,0,0,1,Normal
+56530,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56530,200.0,54.0,True,False,False,1,0,0,1,Normal
+56531,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56531,200.0,33.0,True,False,False,1,0,0,1,Normal
+56532,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56532,200.0,33.0,True,False,False,1,0,0,1,Normal
+56533,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56533,200.0,43.0,True,False,False,1,0,0,1,Normal
+56534,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56534,200.0,29.0,True,False,False,1,0,0,1,Normal
+56535,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56535,200.0,54.0,True,False,False,1,0,0,1,Normal
+56536,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56536,200.0,33.0,True,False,False,1,0,0,1,Normal
+56537,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56537,200.0,53.0,True,False,False,1,0,0,1,Normal
+56538,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56538,200.0,51.0,True,False,False,1,0,0,1,Normal
+56539,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56539,200.0,54.0,True,False,False,1,0,0,1,Normal
+56540,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56540,200.0,29.0,True,False,False,1,0,0,1,Normal
+56541,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56541,200.0,51.0,True,False,False,1,0,0,1,Normal
+56542,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56542,200.0,54.0,True,False,False,1,0,0,1,Normal
+56543,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56543,200.0,33.0,True,False,False,1,0,0,1,Normal
+56544,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56544,200.0,33.0,True,False,False,1,0,0,1,Normal
+56545,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56545,200.0,17.0,True,False,False,1,0,0,1,Normal
+56546,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56546,200.0,33.0,True,False,False,1,0,0,1,Normal
+56547,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56547,200.0,43.0,True,False,False,1,0,0,1,Normal
+56548,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56548,200.0,29.0,True,False,False,1,0,0,1,Normal
+56549,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56549,200.0,43.0,True,False,False,1,0,0,1,Normal
+56550,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56550,200.0,33.0,True,False,False,1,0,0,1,Normal
+56551,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56551,200.0,53.0,True,False,False,1,0,0,1,Normal
+56552,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56552,200.0,29.0,True,False,False,1,0,0,1,Normal
+56553,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56553,200.0,53.0,True,False,False,1,0,0,1,Normal
+56554,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56554,200.0,33.0,True,False,False,1,0,0,1,Normal
+56555,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56555,200.0,29.0,True,False,False,1,0,0,1,Normal
+56556,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56556,200.0,17.0,True,False,False,1,0,0,1,Normal
+56558,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56558,200.0,29.0,True,False,False,1,0,0,1,Normal
+56559,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56559,200.0,54.0,True,False,False,1,0,0,1,Normal
+56560,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56560,200.0,33.0,True,False,False,1,0,0,1,Normal
+56561,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56561,200.0,17.0,True,False,False,1,0,0,1,Normal
+56562,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56562,200.0,29.0,True,False,False,1,0,0,1,Normal
+56563,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56563,200.0,29.0,True,False,False,1,0,0,1,Normal
+56564,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56564,200.0,43.0,True,False,False,1,0,0,1,Normal
+56565,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56565,200.0,29.0,True,False,False,1,0,0,1,Normal
+56566,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56566,200.0,17.0,True,False,False,1,0,0,1,Normal
+56567,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56567,200.0,51.0,True,False,False,1,0,0,1,Normal
+56568,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56568,200.0,29.0,True,False,False,1,0,0,1,Normal
+56569,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56569,200.0,44.0,True,False,False,1,0,0,1,Normal
+56570,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56570,200.0,51.0,True,False,False,1,0,0,1,Normal
+56571,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56571,200.0,29.0,True,False,False,1,0,0,1,Normal
+56572,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56572,200.0,51.0,True,False,False,1,0,0,1,Normal
+56573,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56573,200.0,43.0,True,False,False,1,0,0,1,Normal
+56574,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56574,200.0,51.0,True,False,False,1,0,0,1,Normal
+56575,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56575,200.0,29.0,True,False,False,1,0,0,1,Normal
+56576,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56576,200.0,43.0,True,False,False,1,0,0,1,Normal
+56577,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56577,200.0,29.0,True,False,False,1,0,0,1,Normal
+56578,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56578,200.0,54.0,True,False,False,1,0,0,1,Normal
+56579,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56579,200.0,29.0,True,False,False,1,0,0,1,Normal
+56580,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56580,200.0,33.0,True,False,False,1,0,0,1,Normal
+56581,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56581,200.0,42.0,True,False,False,1,0,0,1,Normal
+56582,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56582,200.0,33.0,True,False,False,1,0,0,1,Normal
+56583,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56583,200.0,53.0,True,False,False,1,0,0,1,Normal
+56584,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56584,200.0,33.0,True,False,False,1,0,0,1,Normal
+56585,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56585,200.0,33.0,True,False,False,1,0,0,1,Normal
+56586,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56586,200.0,54.0,True,False,False,1,0,0,1,Normal
+56587,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56587,200.0,33.0,True,False,False,1,0,0,1,Normal
+56588,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56588,200.0,17.0,True,False,False,1,0,0,1,Normal
+56589,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56589,200.0,33.0,True,False,False,1,0,0,1,Normal
+56590,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56590,200.0,51.0,True,False,False,1,0,0,1,Normal
+56591,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56591,200.0,43.0,True,False,False,1,0,0,1,Normal
+56592,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56592,200.0,29.0,True,False,False,1,0,0,1,Normal
+56593,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56593,200.0,43.0,True,False,False,1,0,0,1,Normal
+56594,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56594,200.0,51.0,True,False,False,1,0,0,1,Normal
+56595,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56595,200.0,17.0,True,False,False,1,0,0,1,Normal
+56596,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56596,200.0,53.0,True,False,False,1,0,0,1,Normal
+56597,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56597,200.0,33.0,True,False,False,1,0,0,1,Normal
+56598,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56598,200.0,43.0,True,False,False,1,0,0,1,Normal
+56599,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56599,200.0,51.0,True,False,False,1,0,0,1,Normal
+56600,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56600,200.0,33.0,True,False,False,1,0,0,1,Normal
+56601,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56601,200.0,53.0,True,False,False,1,0,0,1,Normal
+56603,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+56602,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56602,200.0,54.0,True,False,False,1,0,0,1,Normal
+8000,56603,200.0,33.0,True,False,False,1,0,0,1,Normal
+56604,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56604,200.0,29.0,True,False,False,1,0,0,1,Normal
+56605,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56605,200.0,54.0,True,False,False,1,0,0,1,Normal
+56606,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56606,200.0,54.0,True,False,False,1,0,0,1,Normal
+56607,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56607,200.0,29.0,True,False,False,1,0,0,1,Normal
+56608,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56608,200.0,43.0,True,False,False,1,0,0,1,Normal
+56609,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56609,200.0,51.0,True,False,False,1,0,0,1,Normal
+56610,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56610,200.0,54.0,True,False,False,1,0,0,1,Normal
+56611,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56611,200.0,51.0,True,False,False,1,0,0,1,Normal
+56612,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56612,200.0,33.0,True,False,False,1,0,0,1,Normal
+56613,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56613,200.0,17.0,True,False,False,1,0,0,1,Normal
+56614,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56614,200.0,29.0,True,False,False,1,0,0,1,Normal
+56615,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56615,200.0,54.0,True,False,False,1,0,0,1,Normal
+56616,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56616,200.0,29.0,True,False,False,1,0,0,1,Normal
+56617,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56617,200.0,29.0,True,False,False,1,0,0,1,Normal
+56618,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56618,200.0,17.0,True,False,False,1,0,0,1,Normal
+56619,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56619,200.0,29.0,True,False,False,1,0,0,1,Normal
+56620,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56620,200.0,33.0,True,False,False,1,0,0,1,Normal
+56621,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56621,200.0,54.0,True,False,False,1,0,0,1,Normal
+56622,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56622,200.0,51.0,True,False,False,1,0,0,1,Normal
+56623,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56623,200.0,51.0,True,False,False,1,0,0,1,Normal
+56624,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56624,200.0,29.0,True,False,False,1,0,0,1,Normal
+56625,8000,0.0,30.0,False,False,True,11,0,0,1,Normal
+8000,56625,200.0,53.0,True,False,False,1,0,0,1,Normal
+56626,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56626,200.0,29.0,True,False,False,1,0,0,1,Normal
+56627,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56627,200.0,45.0,True,False,False,1,0,0,1,Normal
+56628,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56628,200.0,51.0,True,False,False,1,0,0,1,Normal
+56629,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56629,200.0,33.0,True,False,False,1,0,0,1,Normal
+56630,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56630,200.0,54.0,True,False,False,1,0,0,1,Normal
+56631,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56631,200.0,29.0,True,False,False,1,0,0,1,Normal
+56632,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56632,200.0,43.0,True,False,False,1,0,0,1,Normal
+56633,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56633,200.0,29.0,True,False,False,1,0,0,1,Normal
+56634,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56634,200.0,33.0,True,False,False,1,0,0,1,Normal
+56635,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56635,200.0,17.0,True,False,False,1,0,0,1,Normal
+56636,8000,0.0,0.0,False,True,False,16,0,0,1,Normal
+8000,56636,200.0,42.0,True,False,False,1,0,0,1,Normal
+56637,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56637,200.0,33.0,True,False,False,1,0,0,1,Normal
+56638,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56638,200.0,29.0,True,False,False,1,0,0,1,Normal
+56639,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56639,200.0,17.0,True,False,False,1,0,0,1,Normal
+56640,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56640,200.0,33.0,True,False,False,1,0,0,1,Normal
+56641,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56641,200.0,29.0,True,False,False,1,0,0,1,Normal
+56642,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56642,200.0,17.0,True,False,False,1,0,0,1,Normal
+56643,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56643,200.0,29.0,True,False,False,1,0,0,1,Normal
+56644,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56644,200.0,54.0,True,False,False,1,0,0,1,Normal
+56645,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56645,200.0,51.0,True,False,False,1,0,0,1,Normal
+56646,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56646,200.0,54.0,True,False,False,1,0,0,1,Normal
+56647,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56647,200.0,29.0,True,False,False,1,0,0,1,Normal
+56649,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56649,200.0,54.0,True,False,False,1,0,0,1,Normal
+56650,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56650,200.0,33.0,True,False,False,1,0,0,1,Normal
+56651,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56651,200.0,33.0,True,False,False,1,0,0,1,Normal
+56652,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56652,200.0,17.0,True,False,False,1,0,0,1,Normal
+56653,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56653,200.0,51.0,True,False,False,1,0,0,1,Normal
+56654,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56654,200.0,29.0,True,False,False,1,0,0,1,Normal
+56755,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56755,200.0,44.0,True,False,False,1,0,0,1,Normal
+56756,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56756,200.0,51.0,True,False,False,1,0,0,1,Normal
+56757,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56757,200.0,29.0,True,False,False,1,0,0,1,Normal
+56758,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56758,200.0,44.0,True,False,False,1,0,0,1,Normal
+56759,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56759,200.0,51.0,True,False,False,1,0,0,1,Normal
+56760,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56760,200.0,29.0,True,False,False,1,0,0,1,Normal
+56761,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56761,200.0,43.0,True,False,False,1,0,0,1,Normal
+56762,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56762,200.0,51.0,True,False,False,1,0,0,1,Normal
+56763,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56763,200.0,29.0,True,False,False,1,0,0,1,Normal
+56764,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56764,200.0,54.0,True,False,False,1,0,0,1,Normal
+56765,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56765,200.0,51.0,True,False,False,1,0,0,1,Normal
+56766,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56766,200.0,51.0,True,False,False,1,0,0,1,Normal
+56767,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56767,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56768,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56768,200.0,51.0,True,False,False,1,0,0,1,Normal
+56769,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56769,200.0,33.0,True,False,False,1,0,0,1,Normal
+56770,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56770,200.0,17.0,True,False,False,1,0,0,1,Normal
+56771,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56771,200.0,29.0,True,False,False,1,0,0,1,Normal
+56772,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56772,200.0,17.0,True,False,False,1,0,0,1,Normal
+56773,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56773,200.0,29.0,True,False,False,1,0,0,1,Normal
+56774,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56774,200.0,54.0,True,False,False,1,0,0,1,Normal
+56775,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56775,200.0,51.0,True,False,False,1,0,0,1,Normal
+56776,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56776,200.0,51.0,True,False,False,1,0,0,1,Normal
+56777,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56777,200.0,43.0,True,False,False,1,0,0,1,Normal
+56778,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56778,200.0,33.0,True,False,False,1,0,0,1,Normal
+56779,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56779,200.0,43.0,True,False,False,1,0,0,1,Normal
+56780,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56780,200.0,29.0,True,False,False,1,0,0,1,Normal
+56781,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56781,200.0,51.0,True,False,False,1,0,0,1,Normal
+56782,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56782,200.0,54.0,True,False,False,1,0,0,1,Normal
+56783,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56783,200.0,29.0,True,False,False,1,0,0,1,Normal
+56784,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56784,200.0,29.0,True,False,False,1,0,0,1,Normal
+56785,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56785,200.0,43.0,True,False,False,1,0,0,1,Normal
+56786,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56786,200.0,33.0,True,False,False,1,0,0,1,Normal
+56787,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56787,200.0,51.0,True,False,False,1,0,0,1,Normal
+56788,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56788,200.0,51.0,True,False,False,1,0,0,1,Normal
+56789,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56789,200.0,43.0,True,False,False,1,0,0,1,Normal
+56790,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56790,200.0,51.0,True,False,False,1,0,0,1,Normal
+56791,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56791,200.0,17.0,True,False,False,1,0,0,1,Normal
+56792,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56792,200.0,33.0,True,False,False,1,0,0,1,Normal
+56793,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56793,200.0,33.0,True,False,False,1,0,0,1,Normal
+56794,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56794,200.0,44.0,True,False,False,1,0,0,1,Normal
+56795,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56795,200.0,33.0,True,False,False,1,0,0,1,Normal
+56796,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56796,200.0,33.0,True,False,False,1,0,0,1,Normal
+56797,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56797,200.0,43.0,True,False,False,1,0,0,1,Normal
+56798,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56798,200.0,33.0,True,False,False,1,0,0,1,Normal
+56799,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56799,200.0,43.0,True,False,False,1,0,0,1,Normal
+56800,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56800,200.0,33.0,True,False,False,1,0,0,1,Normal
+56801,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56801,200.0,54.0,True,False,False,1,0,0,1,Normal
+56802,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56802,200.0,33.0,True,False,False,1,0,0,1,Normal
+56803,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56803,200.0,51.0,True,False,False,1,0,0,1,Normal
+56804,8000,0.0,30.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56804,200.0,53.0,True,False,False,1,0,0,1,Normal
+56805,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56805,200.0,29.0,True,False,False,1,0,0,1,Normal
+56806,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56806,200.0,29.0,True,False,False,1,0,0,1,Normal
+56807,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56807,200.0,17.0,True,False,False,1,0,0,1,Normal
+56808,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56808,200.0,29.0,True,False,False,1,0,0,1,Normal
+56809,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56809,200.0,33.0,True,False,False,1,0,0,1,Normal
+56810,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56810,200.0,42.0,True,False,False,1,0,0,1,Normal
+56811,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56811,200.0,33.0,True,False,False,1,0,0,1,Normal
+56812,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56812,200.0,51.0,True,False,False,1,0,0,1,Normal
+56813,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56813,200.0,54.0,True,False,False,1,0,0,1,Normal
+56814,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56814,200.0,33.0,True,False,False,1,0,0,1,Normal
+56815,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56815,200.0,33.0,True,False,False,1,0,0,1,Normal
+56816,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+56817,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56816,200.0,29.0,True,False,False,1,0,0,1,Normal
+8000,56817,200.0,17.0,True,False,False,1,0,0,1,Normal
+56818,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56818,200.0,17.0,True,False,False,1,0,0,1,Normal
+56819,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56819,200.0,51.0,True,False,False,1,0,0,1,Normal
+56820,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56820,200.0,17.0,True,False,False,1,0,0,1,Normal
+56821,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56821,200.0,51.0,True,False,False,1,0,0,1,Normal
+56822,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56822,200.0,33.0,True,False,False,1,0,0,1,Normal
+56823,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56823,200.0,54.0,True,False,False,1,0,0,1,Normal
+56824,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56824,200.0,33.0,True,False,False,1,0,0,1,Normal
+56825,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56825,200.0,54.0,True,False,False,1,0,0,1,Normal
+56826,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56826,200.0,33.0,True,False,False,1,0,0,1,Normal
+56827,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56827,200.0,54.0,True,False,False,1,0,0,1,Normal
+56828,8000,0.0,31.0,False,False,True,13,1,0,1,Normal
+8000,56828,200.0,17.0,True,False,False,1,0,0,1,Normal
+56829,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56829,200.0,29.0,True,False,False,1,0,0,1,Normal
+56830,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56830,200.0,54.0,True,False,False,1,0,0,1,Normal
+56831,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56831,200.0,29.0,True,False,False,1,0,0,1,Normal
+56832,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56832,200.0,29.0,True,False,False,1,0,0,1,Normal
+56833,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+56834,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56833,200.0,43.0,True,False,False,1,0,0,1,Normal
+8000,56834,200.0,51.0,True,False,False,1,0,0,1,Normal
+56835,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56835,200.0,33.0,True,False,False,1,0,0,1,Normal
+56836,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56836,200.0,42.0,True,False,False,1,0,0,1,Normal
+56837,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56837,200.0,33.0,True,False,False,1,0,0,1,Normal
+56838,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56838,200.0,17.0,True,False,False,1,0,0,1,Normal
+56839,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56839,200.0,51.0,True,False,False,1,0,0,1,Normal
+56840,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56840,200.0,33.0,True,False,False,1,0,0,1,Normal
+56841,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56841,200.0,43.0,True,False,False,1,0,0,1,Normal
+56842,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56842,200.0,29.0,True,False,False,1,0,0,1,Normal
+56843,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56843,200.0,33.0,True,False,False,1,0,0,1,Normal
+56844,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56844,200.0,17.0,True,False,False,1,0,0,1,Normal
+56845,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56845,200.0,29.0,True,False,False,1,0,0,1,Normal
+56846,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56846,200.0,43.0,True,False,False,1,0,0,1,Normal
+56847,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56847,200.0,51.0,True,False,False,1,0,0,1,Normal
+56848,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56848,200.0,33.0,True,False,False,1,0,0,1,Normal
+56849,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56849,200.0,33.0,True,False,False,1,0,0,1,Normal
+56850,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56850,200.0,54.0,True,False,False,1,0,0,1,Normal
+56851,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56851,200.0,29.0,True,False,False,1,0,0,1,Normal
+56852,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56852,200.0,43.0,True,False,False,1,0,0,1,Normal
+56853,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56853,200.0,29.0,True,False,False,1,0,0,1,Normal
+56854,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56854,200.0,29.0,True,False,False,1,0,0,1,Normal
+56855,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56855,200.0,33.0,True,False,False,1,0,0,1,Normal
+56857,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56857,200.0,44.0,True,False,False,1,0,0,1,Normal
+56858,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56858,200.0,33.0,True,False,False,1,0,0,1,Normal
+56859,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56859,200.0,51.0,True,False,False,1,0,0,1,Normal
+56860,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56860,200.0,17.0,True,False,False,1,0,0,1,Normal
+56861,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56861,200.0,33.0,True,False,False,1,0,0,1,Normal
+56862,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56862,200.0,29.0,True,False,False,1,0,0,1,Normal
+56863,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56863,200.0,54.0,True,False,False,1,0,0,1,Normal
+56864,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56864,200.0,51.0,True,False,False,1,0,0,1,Normal
+56865,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56865,200.0,44.0,True,False,False,1,0,0,1,Normal
+56866,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56866,200.0,51.0,True,False,False,1,0,0,1,Normal
+56867,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56867,200.0,51.0,True,False,False,1,0,0,1,Normal
+56868,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56868,200.0,17.0,True,False,False,1,0,0,1,Normal
+56869,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56869,200.0,33.0,True,False,False,1,0,0,1,Normal
+56870,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56870,200.0,51.0,True,False,False,1,0,0,1,Normal
+56871,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56871,200.0,44.0,True,False,False,1,0,0,1,Normal
+56872,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56872,200.0,51.0,True,False,False,1,0,0,1,Normal
+56873,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56873,200.0,33.0,True,False,False,1,0,0,1,Normal
+56874,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56874,200.0,17.0,True,False,False,1,0,0,1,Normal
+56875,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56875,200.0,29.0,True,False,False,1,0,0,1,Normal
+56876,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56876,200.0,29.0,True,False,False,1,0,0,1,Normal
+56877,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56877,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56878,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56878,200.0,51.0,True,False,False,1,0,0,1,Normal
+56879,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56879,200.0,54.0,True,False,False,1,0,0,1,Normal
+56880,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56880,200.0,33.0,True,False,False,1,0,0,1,Normal
+56881,8000,0.0,30.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56881,200.0,53.0,True,False,False,1,0,0,1,Normal
+56882,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56882,200.0,29.0,True,False,False,1,0,0,1,Normal
+56883,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56883,200.0,43.0,True,False,False,1,0,0,1,Normal
+56884,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56884,200.0,51.0,True,False,False,1,0,0,1,Normal
+56885,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56885,200.0,51.0,True,False,False,1,0,0,1,Normal
+56886,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56886,200.0,54.0,True,False,False,1,0,0,1,Normal
+56887,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56887,200.0,51.0,True,False,False,1,0,0,1,Normal
+56888,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56888,200.0,51.0,True,False,False,1,0,0,1,Normal
+56889,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56889,200.0,51.0,True,False,False,1,0,0,1,Normal
+56890,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56890,200.0,17.0,True,False,False,1,0,0,1,Normal
+56891,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56891,200.0,33.0,True,False,False,1,0,0,1,Normal
+56892,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56892,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56893,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56893,200.0,29.0,True,False,False,1,0,0,1,Normal
+56894,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56894,200.0,43.0,True,False,False,1,0,0,1,Normal
+56895,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56895,200.0,51.0,True,False,False,1,0,0,1,Normal
+56896,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56896,200.0,17.0,True,False,False,1,0,0,1,Normal
+56897,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56897,200.0,29.0,True,False,False,1,0,0,1,Normal
+56898,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56898,200.0,33.0,True,False,False,1,0,0,1,Normal
+56899,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56899,200.0,43.0,True,False,False,1,0,0,1,Normal
+56900,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56900,200.0,29.0,True,False,False,1,0,0,1,Normal
+56901,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56901,200.0,17.0,True,False,False,1,0,0,1,Normal
+56902,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56902,200.0,51.0,True,False,False,1,0,0,1,Normal
+56903,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56903,200.0,17.0,True,False,False,1,0,0,1,Normal
+56904,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56904,200.0,51.0,True,False,False,1,0,0,1,Normal
+56905,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56905,200.0,33.0,True,False,False,1,0,0,1,Normal
+56906,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56906,200.0,17.0,True,False,False,1,0,0,1,Normal
+56907,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56907,200.0,33.0,True,False,False,1,0,0,1,Normal
+56908,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56908,200.0,33.0,True,False,False,1,0,0,1,Normal
+56909,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+56910,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56909,200.0,51.0,True,False,False,1,0,0,1,Normal
+8000,56910,200.0,43.0,True,False,False,1,0,0,1,Normal
+56911,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56911,200.0,29.0,True,False,False,1,0,0,1,Normal
+56912,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56912,200.0,44.0,True,False,False,1,0,0,1,Normal
+56913,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56913,200.0,51.0,True,False,False,1,0,0,1,Normal
+56914,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56914,200.0,51.0,True,False,False,1,0,0,1,Normal
+56915,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56915,200.0,33.0,True,False,False,1,0,0,1,Normal
+56916,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+56917,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56916,200.0,33.0,True,False,False,1,0,0,1,Normal
+8000,56917,200.0,17.0,True,False,False,1,0,0,1,Normal
+56918,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56918,200.0,51.0,True,False,False,1,0,0,1,Normal
+56919,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56919,200.0,43.0,True,False,False,1,0,0,1,Normal
+56920,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56920,200.0,51.0,True,False,False,1,0,0,1,Normal
+56921,8000,0.0,31.0,False,False,True,11,0,0,1,Normal
+8000,56921,200.0,54.0,True,False,False,1,0,0,1,Normal
+56922,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56922,200.0,51.0,True,False,False,1,0,0,1,Normal
+56923,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56923,200.0,29.0,True,False,False,1,0,0,1,Normal
+56924,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56924,200.0,33.0,True,False,False,1,0,0,1,Normal
+56925,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56925,200.0,17.0,True,False,False,1,0,0,1,Normal
+56926,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56926,200.0,29.0,True,False,False,1,0,0,1,Normal
+56928,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56928,200.0,51.0,True,False,False,1,0,0,1,Normal
+56929,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56929,200.0,43.0,True,False,False,1,0,0,1,Normal
+56930,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56930,200.0,33.0,True,False,False,1,0,0,1,Normal
+56931,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56931,200.0,17.0,True,False,False,1,0,0,1,Normal
+56932,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56932,200.0,33.0,True,False,False,1,0,0,1,Normal
+56933,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56933,200.0,29.0,True,False,False,1,0,0,1,Normal
+56934,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56934,200.0,51.0,True,False,False,1,0,0,1,Normal
+56935,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56935,200.0,17.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56936,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56936,200.0,33.0,True,False,False,1,0,0,1,Normal
+56937,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56937,200.0,43.0,True,False,False,1,0,0,1,Normal
+56938,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56938,200.0,51.0,True,False,False,1,0,0,1,Normal
+56939,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56939,200.0,33.0,True,False,False,1,0,0,1,Normal
+56940,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56940,200.0,29.0,True,False,False,1,0,0,1,Normal
+56941,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56941,200.0,17.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56942,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56942,200.0,51.0,True,False,False,1,0,0,1,Normal
+56943,8000,0.0,30.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56943,200.0,53.0,True,False,False,1,0,0,1,Normal
+56944,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56944,200.0,33.0,True,False,False,1,0,0,1,Normal
+56945,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56945,200.0,33.0,True,False,False,1,0,0,1,Normal
+56946,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56946,200.0,43.0,True,False,False,1,0,0,1,Normal
+56947,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56947,200.0,51.0,True,False,False,1,0,0,1,Normal
+56948,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56948,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56949,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56949,200.0,29.0,True,False,False,1,0,0,1,Normal
+56950,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56950,200.0,51.0,True,False,False,1,0,0,1,Normal
+56951,8000,0.0,30.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56951,200.0,16.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56952,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56952,200.0,51.0,True,False,False,1,0,0,1,Normal
+56953,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56953,200.0,54.0,True,False,False,1,0,0,1,Normal
+56954,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56954,200.0,51.0,True,False,False,1,0,0,1,Normal
+56955,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56955,200.0,51.0,True,False,False,1,0,0,1,Normal
+56956,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56956,200.0,54.0,True,False,False,1,0,0,1,Normal
+56957,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56957,200.0,51.0,True,False,False,1,0,0,1,Normal
+56958,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56958,200.0,33.0,True,False,False,1,0,0,1,Normal
+56959,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56959,200.0,54.0,True,False,False,1,0,0,1,Normal
+56960,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56960,200.0,51.0,True,False,False,1,0,0,1,Normal
+56961,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56961,200.0,43.0,True,False,False,1,0,0,1,Normal
+56962,8000,0.0,0.0,False,True,False,10,0,1,1,Normal
+8000,56962,200.0,33.0,True,False,False,1,0,0,1,Normal
+56963,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56963,200.0,29.0,True,False,False,1,0,0,1,Normal
+56964,8000,0.0,0.0,False,True,False,13,0,1,1,Normal
+8000,56964,200.0,29.0,True,False,False,1,0,0,1,Normal
+56965,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56965,200.0,54.0,True,False,False,1,0,0,1,Normal
+56966,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,56966,200.0,29.0,True,False,False,1,0,0,1,Normal
+56967,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56967,200.0,17.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56968,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,56968,200.0,33.0,True,False,False,1,0,0,1,Normal
+56969,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56969,200.0,44.0,True,False,False,1,0,0,1,Normal
+56970,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56970,200.0,51.0,True,False,False,1,0,0,1,Normal
+56971,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56971,200.0,54.0,True,False,False,1,0,0,1,Normal
+56972,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,56972,200.0,29.0,True,False,False,1,0,0,1,Normal
+56973,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,56973,200.0,29.0,True,False,False,1,0,0,1,Normal
+56974,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56974,200.0,51.0,True,False,False,1,0,0,1,Normal
+56975,8000,0.0,30.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56975,200.0,53.0,True,False,False,1,0,0,1,Normal
+56976,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,56976,200.0,33.0,True,False,False,1,0,0,1,Normal
+56977,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,56977,200.0,29.0,True,False,False,1,0,0,1,Normal
+56978,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56978,200.0,45.0,True,False,False,1,0,0,1,Normal
+56979,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,56979,200.0,29.0,True,False,False,1,0,0,1,Normal
+56980,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+56981,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56981,200.0,17.0,True,False,False,1,0,0,-1,Shadow/API Attack
+8000,56980,200.0,33.0,True,False,False,1,0,0,1,Normal
+56982,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56982,200.0,51.0,True,False,False,1,0,0,1,Normal
+56983,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56983,200.0,51.0,True,False,False,1,0,0,1,Normal
+56984,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,56984,200.0,29.0,True,False,False,1,0,0,1,Normal
+56985,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56985,200.0,43.0,True,False,False,1,0,0,1,Normal
+56986,8000,0.0,0.0,False,True,False,10,0,1,-1,Shadow/API Attack
+8000,56986,200.0,33.0,True,False,False,1,0,0,1,Normal
+56987,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56987,200.0,51.0,True,False,False,1,0,0,1,Normal
+56988,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56988,200.0,43.0,True,False,False,1,0,0,1,Normal
+56989,8000,0.0,0.0,False,True,False,13,0,1,-1,Shadow/API Attack
+8000,56989,200.0,29.0,True,False,False,1,0,0,1,Normal
+56990,8000,0.0,30.0,False,False,True,13,0,1,1,Normal
+8000,56990,200.0,51.0,True,False,False,1,0,0,1,Normal
+56991,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56991,200.0,17.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56992,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56992,200.0,54.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56993,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56993,200.0,44.0,True,False,False,1,0,0,1,Normal
+56994,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56994,200.0,54.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56995,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56995,200.0,54.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56996,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56996,200.0,54.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56997,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,56997,200.0,43.0,True,False,False,1,0,0,1,Normal
+56998,8000,0.0,31.0,False,False,True,11,0,0,-1,Shadow/API Attack
+8000,56998,200.0,54.0,True,False,False,1,0,0,-1,Shadow/API Attack
+56999,8000,0.0,31.0,False,False,True,13,1,0,-1,Shadow/API Attack
+8000,56999,200.0,17.0,True,False,False,1,0,0,-1,Shadow/API Attack
+57001,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,57001,200.0,44.0,True,False,False,1,0,0,1,Normal
+57002,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,57002,200.0,44.0,True,False,False,1,0,0,1,Normal
+57003,8000,0.0,0.0,False,True,False,16,0,0,-1,Shadow/API Attack
+8000,57003,200.0,43.0,True,False,False,1,0,0,1,Normal
