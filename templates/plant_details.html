@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{% block title %}{{ plant.name }} - GreenLeaf Store{% endblock %}
+
+{% block content %}
+<div class="plant-details-header">
+    <div class="container">
+        <a href="/" class="back-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            Back
+        </a>
+    </div>
+</div>
+
+<main class="plant-details-main">
+    <div class="container">
+        <div class="plant-details-grid">
+            <div class="plant-image-section">
+                <div class="plant-image-large">
+                    <img src="{{ plant.image }}" alt="{{ plant.name }}">
+                </div>
+            </div>
+
+            <div class="plant-info-section">
+                <h1>{{ plant.name }}</h1>
+                <p class="botanical-name">{{ plant.botanical_name }}</p>
+
+                <div class="rating">
+                    <div class="stars">★★★★★</div>
+                    <span>(128 reviews)</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="price-large">₹{{ plant.price }}</span>
+                </div>
+
+                <p class="description">{{ plant.full_description }}</p>
+
+                <div class="benefits">
+                    <h3>Benefits</h3>
+                    <ul>
+                        {% for benefit in plant.benefits %}
+                        <li>
+                            <span class="checkmark">✓</span>
+                            <span>{{ benefit }}</span>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+
+                <div class="actions">
+                    <div class="quantity-selector">
+                        <button onclick="decreaseQuantity()">−</button>
+                        <span id="quantity">1</span>
+                        <button onclick="increaseQuantity()">+</button>
+                    </div>
+                    <button class="btn btn-primary btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        Confirm Purchase
+                    </button>
+                    <button class="btn btn-wishlist" id="wishlistBtn" onclick="toggleWishlist()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="care-tips">
+                    <h3>Care Tips</h3>
+                    <ul>
+                        <li>• Water when soil is dry to touch</li>
+                        <li>• Place in indirect sunlight</li>
+                        <li>• Keep away from cold drafts</li>
+                        <li>• Mist leaves occasionally for humidity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script>
+    let quantity = 1;
+    let isWishlisted = false;
+
+    function increaseQuantity() {
+        quantity++;
+        document.getElementById('quantity').textContent = quantity;
+    }
+
+    function decreaseQuantity() {
+        if (quantity > 1) {
+            quantity--;
+            document.getElementById('quantity').textContent = quantity;
+        }
+    }
+
+    function toggleWishlist() {
+        isWishlisted = !isWishlisted;
+        const btn = document.getElementById('wishlistBtn');
+        if (isWishlisted) {
+            btn.classList.add('active');
+            btn.querySelector('svg').style.fill = 'currentColor';
+        } else {
+            btn.classList.remove('active');
+            btn.querySelector('svg').style.fill = 'none';
+        }
+    }
+</script>
+{% endblock %}

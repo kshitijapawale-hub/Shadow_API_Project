@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard - GreenLeaf Store{% endblock %}
+
+{% block content %}
+<div class="dashboard-header">
+    <div class="container">
+        <div class="dashboard-header-content">
+            <h1>Admin Dashboard</h1>
+            <a href="/dashboard/logout" class="btn btn-secondary">Logout</a>
+        </div>
+    </div>
+</div>
+
+<main class="dashboard-main">
+    <div class="container">
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <h3>Total Plants</h3>
+                <p class="stat-number">8</p>
+                <p class="stat-description">Active products in store</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Total Orders</h3>
+                <p class="stat-number">0</p>
+                <p class="stat-description">Orders this month</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Revenue</h3>
+                <p class="stat-number">₹0</p>
+                <p class="stat-description">Total revenue</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Customers</h3>
+                <p class="stat-number">0</p>
+                <p class="stat-description">Active customers</p>
+            </div>
+        </div>
+
+        <div class="dashboard-section">
+            <h2>API Request Logs</h2>
+            <div class="logs-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>Endpoint</th>
+                            <th>Method</th>
+                            <th>Status</th>
+                            <th>Detection</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2025-01-15 10:30:45</td>
+                            <td>/api/plants</td>
+                            <td>GET</td>
+                            <td>200</td>
+                            <td><span class="badge badge-safe">Safe</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-15 10:31:12</td>
+                            <td>/api/orders</td>
+                            <td>POST</td>
+                            <td>201</td>
+                            <td><span class="badge badge-safe">Safe</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-15 10:32:08</td>
+                            <td>/api/users</td>
+                            <td>GET</td>
+                            <td>200</td>
+                            <td><span class="badge badge-shadow">Shadow</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025-01-15 10:33:22</td>
+                            <td>/api/analytics</td>
+                            <td>GET</td>
+                            <td>200</td>
+                            <td><span class="badge badge-safe">Safe</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</main>
+{% endblock %}

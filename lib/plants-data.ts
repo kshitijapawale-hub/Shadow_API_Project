@@ -1,0 +1,138 @@
+export const plants = [
+  {
+    id: "aloe-vera",
+    name: "Aloe Vera",
+    botanicalName: "Aloe barbadensis miller",
+    price: 199,
+    image: "/aloe-vera-plant-in-pot.jpg",
+    description: "Healing succulent, great for skin and air purification.",
+    fullDescription:
+      "Aloe Vera is a versatile succulent plant known for its healing properties. It thrives in bright, indirect light and requires minimal watering. Perfect for beginners and adds a modern touch to any space.",
+    benefits: [
+      "Natural skin healing properties",
+      "Excellent air purifier",
+      "Low maintenance and drought tolerant",
+      "Medicinal uses for burns and cuts",
+      "Decorative and modern appearance",
+    ],
+  },
+  {
+    id: "snake-plant",
+    name: "Snake Plant",
+    botanicalName: "Sansevieria trifasciata",
+    price: 249,
+    image: "/snake-plant-sansevieria-in-pot.jpg",
+    description: "Hardy plant that purifies air, perfect for bedrooms.",
+    fullDescription:
+      "Snake Plant is one of the most resilient houseplants available. It can survive in low light conditions and requires minimal watering. Known for its air-purifying abilities, it removes toxins like formaldehyde and benzene.",
+    benefits: [
+      "Removes toxins from air",
+      "Survives in low light conditions",
+      "Requires minimal watering",
+      "Oxygen booster at night",
+      "Perfect for bedrooms and offices",
+    ],
+  },
+  {
+    id: "money-plant",
+    name: "Money Plant",
+    botanicalName: "Epipremnum aureum",
+    price: 179,
+    image: "/money-plant-pothos-in-pot.jpg",
+    description: "Symbol of good luck and wealth, low maintenance.",
+    fullDescription:
+      "Money Plant, also known as Pothos, is a trailing vine plant that brings prosperity and good fortune. It's incredibly easy to care for and can adapt to various light conditions. Great for hanging baskets or shelves.",
+    benefits: [
+      "Symbol of good luck and prosperity",
+      "Improves air quality",
+      "Easy to propagate",
+      "Adapts to various light conditions",
+      "Perfect for hanging baskets",
+    ],
+  },
+  {
+    id: "peace-lily",
+    name: "Peace Lily",
+    botanicalName: "Spathiphyllum wallisii",
+    price: 299,
+    image: "/peace-lily-white-flowers-in-pot.jpg",
+    description: "Elegant plant that cleans air and thrives indoors.",
+    fullDescription:
+      "Peace Lily is an elegant flowering plant with beautiful white blooms. It's excellent at removing mold spores and other toxins from the air. The plant will droop when thirsty, making watering easy.",
+    benefits: [
+      "Removes mold spores and toxins",
+      "Beautiful white flowers",
+      "Thrives in low to medium light",
+      "Indicates when it needs water",
+      "Elegant and sophisticated appearance",
+    ],
+  },
+  {
+    id: "areca-palm",
+    name: "Areca Palm",
+    botanicalName: "Dypsis lutescens",
+    price: 349,
+    image: "/areca-palm-tropical-plant-in-pot.jpg",
+    description: "Adds tropical touch, excellent air purifier.",
+    fullDescription:
+      "Areca Palm brings a tropical vibe to any space. It's one of the most effective air-purifying plants and adds humidity to the environment. Perfect for creating a lush, green corner in your home.",
+    benefits: [
+      "Excellent air purifier",
+      "Adds humidity to the air",
+      "Creates tropical atmosphere",
+      "Removes formaldehyde and xylene",
+      "Lush green foliage",
+    ],
+  },
+  {
+    id: "tulsi",
+    name: "Tulsi",
+    botanicalName: "Ocimum tenuiflorum",
+    price: 99,
+    image: "/tulsi-holy-basil-plant-in-pot.jpg",
+    description: "Medicinal herb with spiritual and health benefits.",
+    fullDescription:
+      "Tulsi, also known as Holy Basil, is a sacred herb in Indian culture. It has numerous medicinal properties and is used in traditional medicine. Easy to grow and perfect for kitchen gardens.",
+    benefits: [
+      "Medicinal and healing properties",
+      "Spiritual significance",
+      "Easy to grow",
+      "Perfect for tea and cooking",
+      "Boosts immunity",
+    ],
+  },
+  {
+    id: "spider-plant",
+    name: "Spider Plant",
+    botanicalName: "Chlorophytum comosum",
+    price: 159,
+    image: "/spider-plant-with-babies-in-pot.jpg",
+    description: "Decorative, removes toxins like carbon monoxide.",
+    fullDescription:
+      "Spider Plant is a decorative plant with long, arching leaves. It's incredibly easy to care for and produces baby plants that can be propagated. Excellent at removing toxins from the air.",
+    benefits: [
+      "Filters indoor air effectively",
+      "Easy propagation",
+      "Decorative appearance",
+      "Removes carbon monoxide",
+      "Perfect for beginners",
+    ],
+  },
+  {
+    id: "jade-plant",
+    name: "Jade Plant",
+    botanicalName: "Crassula ovata",
+    price: 229,
+    image: "/jade-plant-succulent-in-pot.jpg",
+    description: "Attractive succulent that brings positivity and prosperity.",
+    fullDescription:
+      "Jade Plant is a beautiful succulent known for bringing prosperity and good fortune. It has thick, fleshy leaves and can live for many years. Perfect for desks and shelves.",
+    benefits: [
+      "Brings prosperity and good fortune",
+      "Long-lived succulent",
+      "Low maintenance",
+      "Beautiful appearance",
+      "Perfect for desks and shelves",
+    ],
+  },
+]
