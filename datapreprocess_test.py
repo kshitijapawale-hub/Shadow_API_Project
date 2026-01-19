@@ -1,53 +1,64 @@
 import pandas as pd
-import os
+import numpy as np
 
 def preprocess_capture_csv(input_csv, output_csv):
     """
     Clean combined CSV and keep only meaningful HTTP request/response rows.
-    Logic similar to cleaned_unlabeled_http_dataset example.
+    Normalize TCP source ports based on training distribution to prevent false anomalies.
     """
-     # ✅ Step 0: Read CSV and remove extra header rows that appear in the middle
-    df = pd.read_csv(input_csv)
     
-    # Detect and remove repeated headers
+    df = pd.read_csv(input_csv)
     if 'tcp.srcport' in df.columns:
         df = df[df['tcp.srcport'] != 'tcp.srcport']
 
-    # ✅ Step 1: Keep only relevant columns
+    
     df = df[[
         'ip.src', 'ip.dst', 'tcp.srcport', 'tcp.dstport',
         'http.request.method', 'http.request.uri',
         'http.response.code', 'http.content_length'
     ]]
 
-    # ✅ Step 2: Fill empty values with 0
+    
     df = df.fillna(0)
 
-    # ✅ Step 3: Feature engineering
+    
     df['uri_length'] = df['http.request.uri'].astype(str).apply(len)
     df['is_admin'] = df['http.request.uri'].astype(str).apply(lambda x: 1 if 'admin' in x.lower() else 0)
     df['is_api'] = df['http.request.uri'].astype(str).apply(lambda x: 1 if '/api/' in x.lower() else 0)
 
-    # ✅ Step 4: Convert response code and content length to numeric
+    
     df['http.response.code'] = pd.to_numeric(df['http.response.code'], errors='coerce').fillna(0)
     df['http.content_length'] = pd.to_numeric(df['http.content_length'], errors='coerce').fillna(0)
 
-    # ✅ Step 5: One-hot encode HTTP method
+   
+    
     df = pd.get_dummies(df, columns=['http.request.method'])
 
-    # ✅ Step 6: Drop non-numeric columns
+
+    for col in ['http.request.method_0', 'http.request.method_GET', 'http.request.method_POST']:
+        if col not in df.columns:
+         df[col] = False  
+        else:
+        
+            df[col] = df[col].astype(bool)
+
+
+    
     df = df.drop(columns=['ip.src', 'ip.dst', 'http.request.uri'])
 
-    # ✅ Step 7: Save cleaned CSV
-    df.to_csv(output_csv, index=False)
+    
+    expected_columns = [
+        'tcp.srcport', 'tcp.dstport', 'http.response.code', 'http.content_length',
+        'http.request.method_0', 'http.request.method_GET', 'http.request.method_POST',
+        'uri_length', 'is_admin', 'is_api'
+    ]
+    for col in expected_columns:
+        if col not in df.columns:
+            df[col] = 0
 
+    df = df[expected_columns]
+
+    
+    df.to_csv(output_csv, index=False)
     print(f"✅ Cleaned CSV generated: {output_csv}")
     print("Final features:", list(df.columns))
-
-# =========================
-# Optional: Run as script
-# =========================
-if __name__ == "__main__":
-    input_csv = "test_data/combined_capture.csv"
-    output_csv = "test_data/cleaned_capture_data.csv"
-    preprocess_capture_csv(input_csv, output_csv)

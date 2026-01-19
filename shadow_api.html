@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow API Detection System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Animated background particles */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(99, 102, 241, 0.5);
+            border-radius: 50%;
+            animation: float 15s infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100vh) translateX(100px); opacity: 0; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 20px 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(99, 102, 241, 0.2);
+        }
+
+        .logo-icon {
+            font-size: 48px;
+            filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.8));
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .logo-text {
+            font-size: 32px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+            animation: fadeInDown 1s ease;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.7);
+            animation: fadeInUp 1s ease;
+        }
+
+        /* Main content card */
+        .main-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            padding: 60px 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+
+        /* Capture button */
+        .capture-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-size: 20px;
+            font-weight: 600;
+            padding: 20px 60px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .capture-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+        }
+
+        .capture-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .capture-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .capture-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .capture-btn span {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Progress section */
+        .progress-section {
+            display: none;
+            margin-top: 40px;
+        }
+
+        .progress-section.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .progress-bar-container {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            height: 12px;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            border-radius: 50px;
+            width: 0%;
+            transition: width 1s ease;
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.6);
+        }
+
+        .status-messages {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .status-message {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            margin-bottom: 10px;
+            opacity: 0;
+            transform: translateX(-20px);
+            border-left: 3px solid #667eea;
+        }
+
+        .status-message.show {
+            animation: slideIn 0.5s ease forwards;
+        }
+
+        @keyframes slideIn {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .status-icon {
+            font-size: 24px;
+        }
+
+        .success-message {
+            display: none;
+            background: rgba(34, 197, 94, 0.1);
+            border: 2px solid #22c55e;
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+
+        .success-message.show {
+            display: block;
+            animation: bounceIn 0.6s ease;
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.5); opacity: 0; }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .success-message h3 {
+            color: #22c55e;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .go-btn {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            padding: 15px 50px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(34, 197, 94, 0.4);
+        }
+
+        .go-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(34, 197, 94, 0.6);
+        }
+
+        /* Admin page styles */
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .back-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            padding: 12px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(-5px);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.6s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+        }
+
+        .stat-card.total {
+            border-left: 4px solid #667eea;
+        }
+
+        .stat-card.normal {
+            border-left: 4px solid #22c55e;
+        }
+
+        .stat-card.shadow {
+            border-left: 4px solid #ef4444;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .stat-value {
+            font-size: 42px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-card.normal .stat-value {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-card.shadow .stat-value {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .results-table {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: fadeIn 1s ease;
+        }
+
+        .table-header {
+            background: rgba(102, 126, 234, 0.2);
+            padding: 20px 30px;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 20px 30px;
+            text-align: left;
+        }
+
+        th {
+            background: rgba(255, 255, 255, 0.05);
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.8);
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        tr {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge.normal {
+            background: rgba(34, 197, 94, 0.2);
+            color: #22c55e;
+            border: 1px solid #22c55e;
+        }
+
+        .badge.shadow {
+            background: rgba(239, 68, 68, 0.2);
+            color: #ef4444;
+            border: 1px solid #ef4444;
+        }
+
+       
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 32px; }
+            .logo-text { font-size: 24px; }
+            .main-card { padding: 40px 20px; }
+            th, td { padding: 15px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated particles -->
+    <div class="particles"></div>
+
+    <div class="container">
+        <!-- Home Page -->
+        <div id="homePage">
+            <div class="header">
+                <div class="logo">
+                    <div class="logo-icon">🛡️</div>
+                    <div class="logo-text">ShadowAPI</div>
+                </div>
+                <h1>Shadow API Detection System</h1>
+                <p class="subtitle">Advanced ML-powered API security monitoring and threat detection</p>
+            </div>
+
+            <div class="main-card">
+                <button class="capture-btn" id="captureBtn">
+                    <span>🚀 Start Capture</span>
+                </button>
+
+                <div class="progress-section" id="progressSection">
+                    <div id="progressPercentage" style="text-align: right; margin-bottom: 5px; font-weight: 600;">0%</div>
+
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+
+                    <div class="status-messages" id="statusMessages"></div>
+
+                    <div class="success-message" id="successMessage">
+                        <h3>✅ Capture and Analysis Completed Successfully!</h3>
+                        <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 20px;">All APIs have been analyzed and classified</p>
+                        <button class="go-btn" id="goBtn">View Results →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admin Page -->
+        <div id="adminPage" class="hidden">
+            <div class="admin-header">
+                <div>
+                    <h1 style="margin-bottom: 10px;">Admin Portal</h1>
+                    <p class="subtitle">API Analysis Dashboard</p>
+                </div>
+                <button class="back-btn" id="backBtn">← Back to Home</button>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card total">
+                    <div class="stat-label">Total APIs</div>
+                    <div class="stat-value" id="totalApis">0</div>
+                </div>
+                <div class="stat-card normal">
+                    <div class="stat-label">Normal APIs</div>
+                    <div class="stat-value" id="normalApis">0</div>
+                </div>
+                <div class="stat-card shadow">
+                    <div class="stat-label">Shadow APIs</div>
+                    <div class="stat-value" id="shadowApis">0</div>
+                </div>
+            </div>
+
+            <div class="results-table">
+                <div class="table-header">📊 Detection Results</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>API Endpoint</th>
+                             <th>HTTP Response Code</th>
+                            <th>Content Length</th>
+                            <th>URI Length</th>
+                            <th>Classification</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody id="resultsTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Create animated particles
+        const particlesContainer = document.querySelector('.particles');
+        for (let i = 0; i < 30; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 15 + 's';
+            particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+            particlesContainer.appendChild(particle);
+        }
+
+       // Fetch real results from FastAPI
+let apiData = [];
+
+async function fetchResults() {
+    try {
+        const response = await fetch("/api/results");
+        const data = await response.json();
+
+        apiData = data.results.map(item => ({
+            endpoint: item.endpoint,
+            label: item.label,
+            http_code: item.http_code,
+            content_length: item.content_length,
+            uri_length: item.uri_length
+        }));
+
+        console.log("Fetched API Data:", apiData);
+    } catch (error) {
+        console.error("Error fetching data:", error);
+        alert("⚠️ Could not load results from backend!");
+    }
+}
+
+
+
+        const statusSteps = [
+            { icon: '🔍', text: 'Starting Tshark packet capture...' },
+            { icon: '📊', text: 'Extracting features from network packets...' },
+            { icon: '🤖', text: 'Applying Isolation Forest ML model...' },
+            { icon: '⚡', text: 'Running anomaly detection algorithm...' },
+            { icon: '✨', text: 'Full pipeline completed successfully!' }
+        ];
+
+        // Elements
+        const captureBtn = document.getElementById('captureBtn');
+        const progressSection = document.getElementById('progressSection');
+        const progressBar = document.getElementById('progressBar');
+        const statusMessages = document.getElementById('statusMessages');
+        const successMessage = document.getElementById('successMessage');
+        const goBtn = document.getElementById('goBtn');
+        const homePage = document.getElementById('homePage');
+        const adminPage = document.getElementById('adminPage');
+        const backBtn = document.getElementById('backBtn');
+        const progressPercentage = document.getElementById('progressPercentage');
+
+
+        
+
+       
+// Start capture (fixed)
+captureBtn.addEventListener('click', () => {
+    captureBtn.disabled = true;
+    progressSection.classList.add('active');
+    statusMessages.innerHTML = '';
+
+    // Connect to FastAPI SSE endpoint
+    const eventSource = new EventSource("/start_capture");
+
+    eventSource.onmessage = function(event) {
+        const line = event.data;
+        const [msg, progress] = line.split("|");  // <-- fixed
+        progressBar.style.width = progress + "%";
+        progressBar.style.width = progress + "%";
+        progressPercentage.textContent = progress + "%";
+
+        // Add line to UI
+        const messageDiv = document.createElement('div');
+        messageDiv.className = 'status-message';
+        messageDiv.innerHTML = `<span class="status-icon"></span><span>${msg}</span>`;  // <-- use msg
+        statusMessages.appendChild(messageDiv);
+        setTimeout(() => messageDiv.classList.add('show'), 10);
+
+        // Show success only at 100%
+        if (parseInt(progress) === 100) {
+            successMessage.classList.add('show');
+            eventSource.close();
+        }
+    };
+
+    eventSource.onerror = function(err) {
+        console.error("SSE error:", err);
+        eventSource.close();
+        alert("🚨 Pipeline failed. Check server logs.");
+        captureBtn.disabled = false;
+    };
+});
+
+
+
+       goBtn.addEventListener('click', async () => {
+    homePage.classList.add('hidden');
+    adminPage.classList.remove('hidden');
+    await fetchResults();   // <-- Fetch data first
+    loadAdminData();        // <-- Then show it
+});
+
+
+        // Back to home
+        backBtn.addEventListener('click', () => {
+            adminPage.classList.add('hidden');
+            homePage.classList.remove('hidden');
+            resetCapture();
+        });
+
+        // Load admin data
+        function loadAdminData() {
+            const total = apiData.length;
+            const normal = apiData.filter(api => api.label === 'Normal').length;
+            const shadow = apiData.filter(api => api.label === 'Shadow').length;
+
+            // Animate counters
+            animateValue('totalApis', 0, total, 1000);
+            animateValue('normalApis', 0, normal, 1000);
+            animateValue('shadowApis', 0, shadow, 1000);
+
+            // Populate table
+            const tbody = document.getElementById('resultsTableBody');
+            tbody.innerHTML = '';
+            
+            apiData.forEach((api, index) => {
+                setTimeout(() => {
+                    const row = document.createElement('tr');
+                    row.style.opacity = '0';
+                    row.innerHTML = `
+                        <td style="font-family: monospace; font-weight: 500;">${api.endpoint}</td>
+                        <td>${api.http_code}</td>
+                        <td>${api.content_length}</td>
+                        <td>${api.uri_length}</td>
+                        <td>
+                            <span class="badge ${api.label.toLowerCase()}">${api.label}</span>
+                        </td>
+                        
+                    `;
+                    tbody.appendChild(row);
+                    setTimeout(() => row.style.opacity = '1', 10);
+                    row.style.transition = 'opacity 0.5s ease';
+                }, index * 100);
+            });
+        }
+
+        // Animate counter
+        function animateValue(id, start, end, duration) {
+            const element = document.getElementById(id);
+            const range = end - start;
+            const increment = range / (duration / 16);
+            let current = start;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= end) {
+                    current = end;
+                    clearInterval(timer);
+                }
+                element.textContent = Math.floor(current);
+            }, 16);
+        }
+
+        // Reset capture
+        function resetCapture() {
+            captureBtn.disabled = false;
+            progressSection.classList.remove('active');
+            progressBar.style.width = '0%';
+            statusMessages.innerHTML = '';
+            successMessage.classList.remove('show');
+        }
+    </script>
+</body>
+</html>
